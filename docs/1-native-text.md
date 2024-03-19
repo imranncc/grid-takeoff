@@ -88,3 +88,11 @@ Risk. The prefix and number checks operate on different portions of the text.
 Observation. A PLAN heading followed by P21 passes. A NOTE heading with the same token fails.
 
 [D02](decisions.md#d02) · [D04](decisions.md#d04)
+
+## 12 · Trace the loss of parts on metadata lines
+
+Risk. Substring filtering can drop a unit along with its field name.
+
+Observation. DETAILS, NUMBER and NAME lines vanish while an ordinary unit remains.
+
+[D02](decisions.md#d02) · [D04](decisions.md#d04)
