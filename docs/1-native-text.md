@@ -96,3 +96,11 @@ Risk. Substring filtering can drop a unit along with its field name.
 Observation. DETAILS, NUMBER and NAME lines vanish while an ordinary unit remains.
 
 [D02](decisions.md#d02) · [D04](decisions.md#d04)
+
+## 13 · Test annotation case against the literal exclusions
+
+Risk. Optical output can change case. The native filter also treats mixed-case fields differently.
+
+Observation. A lowercase pole fails while mixed-case Name text remains inside an accepted box.
+
+[D02](decisions.md#d02) · [D04](decisions.md#d04)
