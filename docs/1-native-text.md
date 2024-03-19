@@ -56,3 +56,11 @@ Risk. A whole-page read includes an unrelated unit beside the transformer.
 Observation. The known clip yields two occurrences of 12-345A and excludes 12-345B.
 
 [D01](decisions.md#d01) · [D02](decisions.md#d02) · [D04](decisions.md#d04)
+
+## 8 · Separate pole legends from numbered callouts
+
+Risk. A legend may mention a real pole number while still being outside the register.
+
+Observation. POLE text is excluded even when it contains a valid P token. A numbered box survives.
+
+[D01](decisions.md#d01) · [D02](decisions.md#d02) · [D04](decisions.md#d04)
