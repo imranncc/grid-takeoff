@@ -40,3 +40,11 @@ Risk. Two diagrams can share ink through a connecting line.
 Observation. Adding the connector merges the two proposals into a single span.
 
 [D01](decisions.md#d01) · [D02](decisions.md#d02) · [D03](decisions.md#d03)
+
+## 6 · Expose the detector’s three-channel input assumption
+
+Risk. An alpha pixmap changes byte alignment even when the sheet appears identical.
+
+Observation. A transparent blank pixmap acquires different proposals than a white RGB page.
+
+[D01](decisions.md#d01) · [D02](decisions.md#d02) · [D03](decisions.md#d03)

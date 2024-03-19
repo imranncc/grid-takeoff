@@ -33,3 +33,10 @@ class Workflow(unittest.TestCase):
             page = doc.new_page()
             page.draw_rect((10,10,30,30))
             self.assertEqual(t.rectangles(page), [])
+
+    def test_identical_borders(self):
+        with t.pdf.open() as doc:
+            page = doc.new_page()
+            for _ in range(2):
+                page.draw_rect((10,10,110,110))
+            self.assertEqual(len(t.rectangles(page)), 1)
