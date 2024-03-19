@@ -24,3 +24,11 @@ Risk. Faint callouts can disappear before text is examined.
 Observation. At 199 the inset survives. At 200 the same geometry is absent.
 
 [D01](decisions.md#d01) · [D02](decisions.md#d02) · [D03](decisions.md#d03)
+
+## 4 · Check proposals when a border runs off the sheet
+
+Risk. A contour touching the page edge is open. Treating it as a closed callout hides missing information.
+
+Observation. The clipped rectangle reaches x zero and has no inferred left margin.
+
+[D01](decisions.md#d01) · [D02](decisions.md#d02) · [D03](decisions.md#d03)
