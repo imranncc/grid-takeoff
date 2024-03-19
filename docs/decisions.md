@@ -1,0 +1,25 @@
+# Decisions and alternatives
+
+The source day identifies a discussion, document or later recollection in UTC. Each note is an independent analysis written on 2026-12-23 in Toronto. The explanations describe review choices. A reported symptom alone cannot identify its cause.
+
+<a id="d01"></a>
+## D01 · Separate outline and reading order
+
+Source day (discussion, UTC) 2024-02-22 · Analysis written 2026-12-23
+
+Repeated identifiers make the first line a poor way to locate a box. Hold the rectangle fixed and compare two text orders before blaming detection.
+
+<a id="d02"></a>
+## D02 · Use independent examples
+
+Source day (discussion, UTC) 2024-03-19 · Analysis written 2026-12-23
+
+The early work involved a proposed division of responsibilities. Similar behavior cannot establish authorship. Use invented traces and leave implementation comparisons outside this study.
+
+<a id="d03"></a>
+## D03 · Count edges before items
+
+Source day (discussion, UTC) 2024-04-01 · Analysis written 2026-12-23
+
+An outlined rectangle has two edges. Compare candidate bounds against a single known item before treating a second read as a second part.
+

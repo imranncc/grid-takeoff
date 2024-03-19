@@ -1,0 +1,39 @@
+import unittest
+from pathlib import Path
+import re
+
+
+class Examples(unittest.TestCase):
+    def test_nested_edges(self):
+        outer, inner = (1, 1, 9, 9), (2, 2, 8, 8)
+        label = (5, 5)
+        hits = [box for box in (outer, inner)
+                if box[0] < label[0] < box[2] and box[1] < label[1] < box[3]]
+        self.assertEqual(len(hits), 2)
+        self.assertEqual(len({label for _ in hits}), 1)
+        self.assertFalse(inner[0] < 1.5 < inner[2])
+
+class Guide(unittest.TestCase):
+    def test_case_links(self):
+        docs = Path(__file__).parent / "docs"
+        records = (docs / "decisions.md").read_text(encoding="utf8")
+        ids = re.findall(r"^## (D\d+) ", records, re.M)
+        self.assertEqual(len(ids), len(set(ids)))
+        cases, seen = [], set()
+        for file in sorted(docs.glob("[1-8]-*.md")):
+            for block in file.read_text(encoding="utf8").split("\n## ")[1:]:
+                cases.append(int(block.split()[0]))
+                refs = re.findall(r"\[(D\d+)\]\(decisions.md#(d\d+)\)", block)
+                self.assertTrue(refs)
+                for key, anchor in refs:
+                    self.assertIn(key, ids)
+                    self.assertEqual(anchor, key.lower())
+                    self.assertIn('<a id="' + anchor + '"></a>', records)
+                    seen.add(key)
+                self.assertRegex(block, r"(?s)Risk\. .+\n\nObservation\. .+")
+        self.assertEqual(seen, set(ids))
+        self.assertEqual(cases, list(range(1, len(cases) + 1)))
+
+
+if __name__ == "__main__":
+    unittest.main()

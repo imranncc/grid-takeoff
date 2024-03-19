@@ -1,0 +1,29 @@
+from pathlib import Path
+import tempfile
+import unittest
+from unittest.mock import patch
+
+import demo
+import takeoff as t
+
+
+class Workflow(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        temp = tempfile.TemporaryDirectory()
+        cls.addClassCleanup(temp.cleanup)
+        cls.base = Path(temp.name) / "samples"
+        demo.fixtures(cls.base)
+        cls.doc = t.pdf.open(cls.base / "native.pdf")
+        cls.scan = t.pdf.open(cls.base / "scan.pdf")
+        cls.addClassCleanup(cls.doc.close)
+        cls.addClassCleanup(cls.scan.close)
+
+    def setUp(self):
+        temp = tempfile.TemporaryDirectory()
+        self.addCleanup(temp.cleanup)
+        self.path = Path(temp.name)
+
+    def test_vector(self):
+        self.assertEqual(t.rectangles(self.doc[0]), [(30, 85, 270, 300), (310, 85, 550, 300)])
+        self.assertFalse(t.rectangles(self.scan[0]))
