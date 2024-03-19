@@ -16,3 +16,11 @@ Risk. Uniform ink and a blank sheet have opposite brightness but no internal tra
 Observation. Both give zero contours. A black inset on white produces one.
 
 [D01](decisions.md#d01) · [D02](decisions.md#d02) · [D03](decisions.md#d03)
+
+## 3 · Measure the gray cutoff on faint lines
+
+Risk. Faint callouts can disappear before text is examined.
+
+Observation. At 199 the inset survives. At 200 the same geometry is absent.
+
+[D01](decisions.md#d01) · [D02](decisions.md#d02) · [D03](decisions.md#d03)
