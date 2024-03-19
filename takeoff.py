@@ -14,3 +14,8 @@ def rectangles(page):
                 if bounds.width >= 45 and bounds.height >= 25:
                     boxes.add(tuple(bounds))
     return sorted(boxes, key=lambda box: (box[1], box[0]))
+
+
+def native(page, box):
+    clip = pdf.Rect(box) * page.derotation_matrix
+    return page.get_text("text", clip=clip, sort=True).strip()

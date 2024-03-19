@@ -48,3 +48,11 @@ Risk. An alpha pixmap changes byte alignment even when the sheet appears identic
 Observation. A transparent blank pixmap acquires different proposals than a white RGB page.
 
 [D01](decisions.md#d01) · [D02](decisions.md#d02) · [D03](decisions.md#d03)
+
+## 7 · Isolate the selected box on a searchable page
+
+Risk. A whole-page read includes an unrelated unit beside the transformer.
+
+Observation. The known clip yields two occurrences of 12-345A and excludes 12-345B.
+
+[D01](decisions.md#d01) · [D02](decisions.md#d02) · [D04](decisions.md#d04)

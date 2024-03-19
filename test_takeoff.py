@@ -40,3 +40,8 @@ class Workflow(unittest.TestCase):
             for _ in range(2):
                 page.draw_rect((10,10,110,110))
             self.assertEqual(len(t.rectangles(page)), 1)
+
+    def test_selectable(self):
+        self.assertEqual(t.native(self.doc[0], (30, 85, 270, 300)).splitlines(),
+                         ["P27", "CLAMP", "CLAMP", "SLEEVE"])
+        self.assertFalse(t.native(self.scan[0], self.scan[0].rect))
