@@ -32,3 +32,11 @@ Risk. A contour touching the page edge is open. Treating it as a closed callout 
 Observation. The clipped rectangle reaches x zero and has no inferred left margin.
 
 [D01](decisions.md#d01) · [D02](decisions.md#d02) · [D03](decisions.md#d03)
+
+## 5 · Show how a feeder line joins separate dark regions
+
+Risk. Two diagrams can share ink through a connecting line.
+
+Observation. Adding the connector merges the two proposals into a single span.
+
+[D01](decisions.md#d01) · [D02](decisions.md#d02) · [D03](decisions.md#d03)
