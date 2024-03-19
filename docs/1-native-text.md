@@ -64,3 +64,11 @@ Risk. A legend may mention a real pole number while still being outside the regi
 Observation. POLE text is excluded even when it contains a valid P token. A numbered box survives.
 
 [D01](decisions.md#d01) · [D02](decisions.md#d02) · [D04](decisions.md#d04)
+
+## 9 · Check whether the length gate drops a short valid label
+
+Risk. A compact box may contain a legitimate identifier and little else.
+
+Observation. Only the 21-character version passes after stripping whitespace.
+
+[D02](decisions.md#d02) · [D04](decisions.md#d04)
