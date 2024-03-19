@@ -27,3 +27,9 @@ class Workflow(unittest.TestCase):
     def test_vector(self):
         self.assertEqual(t.rectangles(self.doc[0]), [(30, 85, 270, 300), (310, 85, 550, 300)])
         self.assertFalse(t.rectangles(self.scan[0]))
+
+    def test_small_rectangles(self):
+        with t.pdf.open() as doc:
+            page = doc.new_page()
+            page.draw_rect((10,10,30,30))
+            self.assertEqual(t.rectangles(page), [])
