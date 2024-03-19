@@ -23,3 +23,10 @@ Source day (discussion, UTC) 2024-04-01 · Analysis written 2026-12-23
 
 An outlined rectangle has two edges. Compare candidate bounds against a single known item before treating a second read as a second part.
 
+<a id="d04"></a>
+## D04 · Check the gate before cleanup
+
+Source day (discussion, UTC) 2024-04-01 · Analysis written 2026-12-23
+
+A long block can qualify because of a later number, then shrink during cleanup. Record the input and remaining lines separately so a short result can be explained.
+
