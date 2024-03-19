@@ -72,3 +72,11 @@ Risk. A compact box may contain a legitimate identifier and little else.
 Observation. Only the 21-character version passes after stripping whitespace.
 
 [D02](decisions.md#d02) · [D04](decisions.md#d04)
+
+## 10 · Probe identifier boundaries beside revision suffixes
+
+Risk. A revision letter can be mistaken for part of a pole number.
+
+Observation. The regex accepts a parenthesis after the digits and rejects an attached letter or underscore.
+
+[D02](decisions.md#d02) · [D04](decisions.md#d04)
