@@ -80,3 +80,11 @@ Risk. A revision letter can be mistaken for part of a pole number.
 Observation. The regex accepts a parenthesis after the digits and rejects an attached letter or underscore.
 
 [D02](decisions.md#d02) · [D04](decisions.md#d04)
+
+## 11 · Locate the pole token within a multi-line annotation
+
+Risk. The prefix and number checks operate on different portions of the text.
+
+Observation. A PLAN heading followed by P21 passes. A NOTE heading with the same token fails.
+
+[D02](decisions.md#d02) · [D04](decisions.md#d04)
