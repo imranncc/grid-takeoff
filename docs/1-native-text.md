@@ -128,3 +128,11 @@ Risk. A rendered scan retains ink while losing selectable characters.
 Observation. The raster copy still has contours but returns no native matches.
 
 [D02](decisions.md#d02) · [D04](decisions.md#d04)
+
+## 17 · Test rotated page coordinates against native clipping
+
+Risk. Rendered positions rotate with a page while native clips expect unrotated coordinates.
+
+Observation. A valid off-center callout is missed after a quarter turn.
+
+[D02](decisions.md#d02) · [D03](decisions.md#d03)
