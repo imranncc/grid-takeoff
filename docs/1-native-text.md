@@ -144,3 +144,11 @@ Risk. Scaling a proposed pixel box without mapping back to points changes the te
 Observation. A doubled proposal misses the text that its original page-point box captures.
 
 [D02](decisions.md#d02) · [D03](decisions.md#d03)
+
+## 19 · Distinguish drawing labels from callout text
+
+Risk. A bare number in a parts list can resemble a drawing reference.
+
+Observation. The labeled identifier retains leading zeros. An unlabeled identifier returns no match.
+
+[D02](decisions.md#d02) · [D05](decisions.md#d05)

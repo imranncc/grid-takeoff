@@ -30,3 +30,10 @@ Source day (discussion, UTC) 2024-04-01 · Analysis written 2026-12-23
 
 A long block can qualify because of a later number, then shrink during cleanup. Record the input and remaining lines separately so a short result can be explained.
 
+<a id="d05"></a>
+## D05 · Check where the label came from
+
+Source day (discussion, UTC) 2024-04-01 · Analysis written 2026-12-23
+
+A page-wide search may find a label before the title block. Place a conflicting label at the top and compare the selected identifier with a corner-only read.
+

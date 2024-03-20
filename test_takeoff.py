@@ -51,3 +51,9 @@ class Workflow(unittest.TestCase):
             page = doc[0]
             page.set_rotation(90)
             self.assertIn("P27", t.native(page, t.rectangles(page)[0]))
+
+    def test_identity(self):
+        self.assertEqual(t.drawing("DRAWING NO. 1234-1234567"), "1234-1234567")
+        self.assertEqual(t.drawing("DWG: A2\nDWG: A2"), "A2")
+        self.assertFalse(t.drawing("DWG: A2\nDWG: A3"))
+        self.assertFalse(t.drawing("DRAWING NO"))
