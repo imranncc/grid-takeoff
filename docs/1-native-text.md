@@ -152,3 +152,11 @@ Risk. A bare number in a parts list can resemble a drawing reference.
 Observation. The labeled identifier retains leading zeros. An unlabeled identifier returns no match.
 
 [D02](decisions.md#d02) · [D05](decisions.md#d05)
+
+## 20 · Determine which drawing label wins on a revision sheet
+
+Risk. The function description implies a corner lookup. A page-wide search can select a superseded reference.
+
+Observation. The first inserted identifier wins even with a second identifier near the bottom right.
+
+[D02](decisions.md#d02) · [D05](decisions.md#d05)
