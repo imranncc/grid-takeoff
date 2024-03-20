@@ -120,3 +120,11 @@ Risk. Two nested proposals can read the same text. Counting each result separate
 Observation. One outline with one inscription returns that inscription twice.
 
 [D02](decisions.md#d02) · [D03](decisions.md#d03)
+
+## 16 · Compare searchable and flattened copies of the same box
+
+Risk. A rendered scan retains ink while losing selectable characters.
+
+Observation. The raster copy still has contours but returns no native matches.
+
+[D02](decisions.md#d02) · [D04](decisions.md#d04)
