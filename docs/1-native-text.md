@@ -160,3 +160,11 @@ Risk. The function description implies a corner lookup. A page-wide search can s
 Observation. The first inserted identifier wins even with a second identifier near the bottom right.
 
 [D02](decisions.md#d02) · [D05](decisions.md#d05)
+
+## 21 · Compare wrapped DWG labels with typographic dashes
+
+Risk. A line break between fields and a dash substitution have different consequences.
+
+Observation. Whitespace across lines is tolerated. An en dash does not match the ASCII separator.
+
+[D02](decisions.md#d02) · [D05](decisions.md#d05)
