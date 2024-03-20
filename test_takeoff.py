@@ -57,3 +57,6 @@ class Workflow(unittest.TestCase):
         self.assertEqual(t.drawing("DWG: A2\nDWG: A2"), "A2")
         self.assertFalse(t.drawing("DWG: A2\nDWG: A3"))
         self.assertFalse(t.drawing("DRAWING NO"))
+
+    def test_unlabelled_numbers(self):
+        self.assertFalse(t.drawing("1234-1234567\nP22"))
