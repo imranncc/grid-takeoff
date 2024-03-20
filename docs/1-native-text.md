@@ -112,3 +112,11 @@ Risk. The length guard runs before line removal. A remaining short label can loo
 Observation. A long annotation reduced to P19 survives while P19 alone fails.
 
 [D02](decisions.md#d02) · [D04](decisions.md#d04)
+
+## 15 · Explain duplicate native reads from a single border
+
+Risk. Two nested proposals can read the same text. Counting each result separately overstates quantity.
+
+Observation. One outline with one inscription returns that inscription twice.
+
+[D02](decisions.md#d02) · [D03](decisions.md#d03)
