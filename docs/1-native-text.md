@@ -104,3 +104,11 @@ Risk. Optical output can change case. The native filter also treats mixed-case f
 Observation. A lowercase pole fails while mixed-case Name text remains inside an accepted box.
 
 [D02](decisions.md#d02) · [D04](decisions.md#d04)
+
+## 14 · Compare eligibility before and after metadata removal
+
+Risk. The length guard runs before line removal. A remaining short label can look inconsistent.
+
+Observation. A long annotation reduced to P19 survives while P19 alone fails.
+
+[D02](decisions.md#d02) · [D04](decisions.md#d04)
