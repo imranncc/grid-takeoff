@@ -19,3 +19,11 @@ def rectangles(page):
 def native(page, box):
     clip = pdf.Rect(box) * page.derotation_matrix
     return page.get_text("text", clip=clip, sort=True).strip()
+
+
+def drawing(text):
+    labels = re.findall(
+        r"(?im)^\s*(?:DWG|DRAWING)(?:[ \t]+(?:NO\.?|NUMBER))?[ \t:#]+"
+        r"([A-Z0-9][A-Z0-9._-]{0,63})[ \t]*$", text)
+    unique = {s for s in labels if any(c.isdigit() for c in s)}
+    return unique.pop() if len(unique) == 1 else ""
