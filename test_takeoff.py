@@ -45,3 +45,9 @@ class Workflow(unittest.TestCase):
         self.assertEqual(t.native(self.doc[0], (30, 85, 270, 300)).splitlines(),
                          ["P27", "CLAMP", "CLAMP", "SLEEVE"])
         self.assertFalse(t.native(self.scan[0], self.scan[0].rect))
+
+    def test_rotation(self):
+        with t.pdf.open(self.base / "native.pdf") as doc:
+            page = doc[0]
+            page.set_rotation(90)
+            self.assertIn("P27", t.native(page, t.rectangles(page)[0]))

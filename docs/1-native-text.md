@@ -136,3 +136,11 @@ Risk. Rendered positions rotate with a page while native clips expect unrotated 
 Observation. A valid off-center callout is missed after a quarter turn.
 
 [D02](decisions.md#d02) · [D03](decisions.md#d03)
+
+## 18 · Measure whether pixel proposals stay valid at double DPI
+
+Risk. Scaling a proposed pixel box without mapping back to points changes the text clip.
+
+Observation. A doubled proposal misses the text that its original page-point box captures.
+
+[D02](decisions.md#d02) · [D03](decisions.md#d03)
