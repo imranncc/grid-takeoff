@@ -168,3 +168,11 @@ Risk. A line break between fields and a dash substitution have different consequ
 Observation. Whitespace across lines is tolerated. An en dash does not match the ASCII separator.
 
 [D02](decisions.md#d02) · [D05](decisions.md#d05)
+
+## 22 · Trace eligible regions across multiple pages
+
+Risk. The earlier file-oriented extractor returns one sequence without page identifiers.
+
+Observation. Two matching sheets appear in page order with identical bounding boxes.
+
+[D02](decisions.md#d02) · [D04](decisions.md#d04)
