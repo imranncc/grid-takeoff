@@ -176,3 +176,11 @@ Risk. The earlier file-oriented extractor returns one sequence without page iden
 Observation. Two matching sheets appear in page order with identical bounding boxes.
 
 [D02](decisions.md#d02) · [D04](decisions.md#d04)
+
+## 23 · Compare visual order with the PDF text stream
+
+Risk. A visually higher label may have been inserted after its components.
+
+Observation. Two identical layouts differ in eligibility when their insertion order changes.
+
+[D01](decisions.md#d01) · [D02](decisions.md#d02) · [D04](decisions.md#d04)
