@@ -184,3 +184,11 @@ Risk. A visually higher label may have been inserted after its components.
 Observation. Two identical layouts differ in eligibility when their insertion order changes.
 
 [D01](decisions.md#d01) · [D02](decisions.md#d02) · [D04](decisions.md#d04)
+
+## 24 · Check a callout drawn only in the annotation layer
+
+Risk. A free-text annotation can enter a text extraction even if a viewer suppresses annotation rendering.
+
+Observation. The rendered samples differ with annotation visibility and native text still includes P12.
+
+[D02](decisions.md#d02) · [D04](decisions.md#d04)
