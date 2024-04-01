@@ -24,3 +24,11 @@ Risk. Two sheets can carry a shared drawing identifier.
 Observation. The second export removes the first box and restarts numbering.
 
 [D02](decisions.md#d02) · [D06](decisions.md#d06) · [D50](decisions.md#d50)
+
+## 28 · Trace a missing drawing label into the batch filename
+
+Risk. A failed lookup can pool unrelated sheets under an implicit name.
+
+Observation. The native parser returns None and the writer creates None.txt.
+
+[D02](decisions.md#d02) · [D05](decisions.md#d05) · [D50](decisions.md#d50)
