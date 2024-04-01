@@ -72,3 +72,8 @@ class Workflow(unittest.TestCase):
 
     def test_unit_separation(self):
         self.assertEqual(self.item("P1\n A  B \n\nC").parts, ("A  B","C"))
+
+    def test_reject_unsafe_id(self):
+        for label in ("../folder", "", "A/B", "A\nB", "=2"):
+            with self.assertRaises(ValueError):
+                self.item(sheet=label)
