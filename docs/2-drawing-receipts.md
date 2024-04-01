@@ -112,3 +112,11 @@ Risk. Case-sensitive suffix checks can omit valid drawings.
 Observation. An uppercase PDF is skipped before the file reader opens it.
 
 [D02](decisions.md#d02) · [D06](decisions.md#d06) · [D50](decisions.md#d50)
+
+## 39 · Compare a missing ID in workbook and receipt outputs
+
+Risk. A blank cell is easy to misinterpret as a valid drawing group.
+
+Observation. The alternate table records a blank ID alongside a detected callout.
+
+[D02](decisions.md#d02) · [D05](decisions.md#d05) · [D50](decisions.md#d50)
