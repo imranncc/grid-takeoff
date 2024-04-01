@@ -64,3 +64,11 @@ Risk. Discarding the bounds loses the connection to a drawing region.
 Observation. The spreadsheet reopens with sequential box numbers, content and tuple text.
 
 [D02](decisions.md#d02) · [D06](decisions.md#d06) · [D50](decisions.md#d50)
+
+## 33 · Inspect the empty schema after a missed sheet
+
+Risk. A valid workbook can mask the absence of detections.
+
+Observation. The file has three headers and no data rows.
+
+[D02](decisions.md#d02) · [D06](decisions.md#d06) · [D50](decisions.md#d50)
