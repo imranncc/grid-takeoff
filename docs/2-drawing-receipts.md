@@ -32,3 +32,11 @@ Risk. A failed lookup can pool unrelated sheets under an implicit name.
 Observation. The native parser returns None and the writer creates None.txt.
 
 [D02](decisions.md#d02) · [D05](decisions.md#d05) · [D50](decisions.md#d50)
+
+## 29 · Inspect a receipt after an interrupted box sequence
+
+Risk. A partial output can look like a complete one after a writer fails.
+
+Observation. An invalid second record leaves only the first box on disk.
+
+[D02](decisions.md#d02) · [D06](decisions.md#d06) · [D50](decisions.md#d50)
