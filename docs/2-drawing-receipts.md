@@ -104,3 +104,11 @@ Risk. The two-column export preserves DWG identity while dropping bounding boxes
 Observation. One synthetic page yields its drawing code and flattened text in distinct cells.
 
 [D02](decisions.md#d02) · [D06](decisions.md#d06) · [D50](decisions.md#d50)
+
+## 38 · Measure which drawing extensions enter a folder run
+
+Risk. Case-sensitive suffix checks can omit valid drawings.
+
+Observation. An uppercase PDF is skipped before the file reader opens it.
+
+[D02](decisions.md#d02) · [D06](decisions.md#d06) · [D50](decisions.md#d50)
