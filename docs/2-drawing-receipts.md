@@ -80,3 +80,11 @@ Risk. A reviewer needs to see if the text and workbook disagree about removed ch
 Observation. Both paths remove Ω and preserve the same multi-line payload.
 
 [D02](decisions.md#d02) · [D06](decisions.md#d06) · [D50](decisions.md#d50)
+
+## 35 · Check for missing drawing identity in combined rows
+
+Risk. Two different pages can produce identical local boxes.
+
+Observation. The sheet distinguishes the rows by number only and carries no drawing key.
+
+[D02](decisions.md#d02) · [D06](decisions.md#d06) · [D50](decisions.md#d50)
