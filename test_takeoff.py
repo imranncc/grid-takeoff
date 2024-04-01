@@ -69,3 +69,6 @@ class Workflow(unittest.TestCase):
         self.assertEqual((item.header, item.number), ("P007", 7))
         self.assertEqual(item.parts.count("CLAMP"), 2)
         self.assertEqual(self.item("Pole #9\nheavy clamp").parts, ("heavy clamp",))
+
+    def test_unit_separation(self):
+        self.assertEqual(self.item("P1\n A  B \n\nC").parts, ("A  B","C"))
