@@ -8,3 +8,11 @@ Risk. Coordinate order may differ from reading order.
 Observation. The export follows input order and numbers boxes starting at one.
 
 [D02](decisions.md#d02) · [D06](decisions.md#d06) · [D50](decisions.md#d50)
+
+## 26 · Measure what survives printable filtering
+
+Risk. A component rating can contain symbols that disappear during export.
+
+Observation. The degree sign is lost while the tab and newline survive.
+
+[D02](decisions.md#d02) · [D06](decisions.md#d06) · [D50](decisions.md#d50)
