@@ -60,3 +60,12 @@ class Workflow(unittest.TestCase):
 
     def test_unlabelled_numbers(self):
         self.assertFalse(t.drawing("1234-1234567\nP22"))
+
+    def item(self, text="P007\nCLAMP\nCLAMP\nFUSE", sheet="A1"):
+        return t.parse(sheet, 1, text)
+
+    def test_header(self):
+        item = self.item()
+        self.assertEqual((item.header, item.number), ("P007", 7))
+        self.assertEqual(item.parts.count("CLAMP"), 2)
+        self.assertEqual(self.item("Pole #9\nheavy clamp").parts, ("heavy clamp",))

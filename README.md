@@ -3,3 +3,4 @@
 This stage contains the available drawing functions, fictional fixtures and their regression checks. Use Python 3.14, install the pinned requirements and run `python -B -m unittest -v` and `python -B check.py -v`. Raster transcription checks require Tesseract 5 with English data. Use only synthetic examples. The case guides compare alternative behaviors. Some describe failure modes deliberately avoided by the current code.
 
 1. [Native text](docs/1-native-text.md)
+2. [Drawing receipts](docs/2-drawing-receipts.md)

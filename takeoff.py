@@ -27,3 +27,26 @@ def drawing(text):
         r"([A-Z0-9][A-Z0-9._-]{0,63})[ \t]*$", text)
     unique = {s for s in labels if any(c.isdigit() for c in s)}
     return unique.pop() if len(unique) == 1 else ""
+from dataclasses import dataclass
+
+
+@dataclass(frozen=True)
+class Item:
+    sheet: str
+    page: int
+    header: str
+    number: int
+    parts: tuple[str, ...]
+
+
+def parse(sheet, page, text):
+    if not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9._-]{0,63}", sheet):
+        raise ValueError("Supply a drawing ID using letters, digits, dot, dash or underscore")
+    lines = [x.strip() for x in text.splitlines() if x.strip()]
+    header = re.fullmatch(r"P(?:OLE)?[ #:-]*(\d{1,12})", lines[0], re.I) if lines else None
+    if not header or len(lines) < 2:
+        raise ValueError("Expected a pole heading like P07 and at least one part")
+    if any(len(line) > 500 or re.fullmatch(r"P(?:OLE)?[ #:-]*\d+", line, re.I)
+           or re.search(r"[\x00-\x1f]", line) for line in lines[1:]):
+        raise ValueError("Select one pole at a time and check the component lines")
+    return Item(sheet, page, lines[0], int(header[1]), tuple(lines[1:]))

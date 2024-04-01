@@ -37,3 +37,17 @@ Source day (discussion, UTC) 2024-04-01 · Analysis written 2026-12-23
 
 A page-wide search may find a label before the title block. Place a conflicting label at the top and compare the selected identifier with a corner-only read.
 
+<a id="d06"></a>
+## D06 · Keep the drawing key with the row
+
+Source day (discussion, UTC) 2024-04-01 · Analysis written 2026-12-23
+
+A combined table simplifies sorting but identical bounds recur across pages. Test whether a row still identifies its drawing after the table is sorted.
+
+<a id="d50"></a>
+## D50 · Follow the quantity back to the drawing
+
+Source day (later recollection, UTC) 2025-10-02 · Analysis written 2026-12-23
+
+A later recollection links estimating to equipment on individual poles. Test whether a reviewer can trace one quantity through the pole to its drawing. No productivity estimate follows.
+

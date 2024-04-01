@@ -12,6 +12,12 @@ class Examples(unittest.TestCase):
         self.assertEqual(len(hits), 2)
         self.assertEqual(len({label for _ in hits}), 1)
         self.assertFalse(inner[0] < 1.5 < inner[2])
+    def test_receipt_reimport(self):
+        first = ["A clamp"]
+        growing = first + ["B sleeve"]
+        self.assertEqual((first + growing).count("A clamp"), 2)
+        self.assertEqual((first + growing[len(first):]).count("A clamp"), 1)
+        self.assertNotEqual("A clamp".split(), ["A clamp"])
 
 class Guide(unittest.TestCase):
     def test_case_links(self):
