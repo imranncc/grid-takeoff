@@ -88,3 +88,11 @@ Risk. Two different pages can produce identical local boxes.
 Observation. The sheet distinguishes the rows by number only and carries no drawing key.
 
 [D02](decisions.md#d02) · [D06](decisions.md#d06) · [D50](decisions.md#d50)
+
+## 36 · Compare character cleanup in the two spreadsheet paths
+
+Risk. An alphanumeric filter can concatenate two component lines.
+
+Observation. The alternate cleaner preserves accented letters and removes the separator.
+
+[D02](decisions.md#d02) · [D06](decisions.md#d06) · [D50](decisions.md#d50)
