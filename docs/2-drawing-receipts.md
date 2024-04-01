@@ -72,3 +72,11 @@ Risk. A valid workbook can mask the absence of detections.
 Observation. The file has three headers and no data rows.
 
 [D02](decisions.md#d02) · [D06](decisions.md#d06) · [D50](decisions.md#d50)
+
+## 34 · Compare the batch workbook with its text receipt
+
+Risk. A reviewer needs to see if the text and workbook disagree about removed characters.
+
+Observation. Both paths remove Ω and preserve the same multi-line payload.
+
+[D02](decisions.md#d02) · [D06](decisions.md#d06) · [D50](decisions.md#d50)
