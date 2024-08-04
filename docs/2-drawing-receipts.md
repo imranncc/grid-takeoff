@@ -120,3 +120,11 @@ Risk. A blank cell is easy to misinterpret as a valid drawing group.
 Observation. The alternate table records a blank ID alongside a detected callout.
 
 [D02](decisions.md#d02) · [D05](decisions.md#d05) · [D50](decisions.md#d50)
+
+## 40 · Show how successive selections share a receipt
+
+Risk. Without drawing context a second selection might erase the first.
+
+Observation. Both lines share one file and a blank line separates submissions.
+
+[D10](decisions.md#d10) · [D15](decisions.md#d15)

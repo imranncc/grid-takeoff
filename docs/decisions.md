@@ -51,3 +51,17 @@ Source day (later recollection, UTC) 2025-10-02 · Analysis written 2026-12-23
 
 A later recollection links estimating to equipment on individual poles. Test whether a reviewer can trace one quantity through the pole to its drawing. No productivity estimate follows.
 
+<a id="d10"></a>
+## D10 · Check the cost of a shared receipt
+
+Source day (discussion, UTC) 2024-08-03 · Analysis written 2026-12-23
+
+Appending preserves earlier selections without reopening a workbook. Interleave two drawings and try to assign each block using only the saved text.
+
+<a id="d15"></a>
+## D15 · Define the manual workflow
+
+Source day (document, UTC) 2024-08-06 · Analysis written 2026-12-23
+
+Selection, visible feedback and a text receipt formed a complete review path. Treat automated selection and live spreadsheet updates as proposals at this point.
+
