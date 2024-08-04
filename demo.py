@@ -2,7 +2,7 @@
 from pathlib import Path
 import sys
 
-import fitz as pdf
+import pymupdf as pdf
 
 
 def fixtures(output):

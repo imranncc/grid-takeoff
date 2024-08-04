@@ -2,7 +2,7 @@
 from pathlib import Path
 import re
 
-import fitz as pdf
+import pymupdf as pdf
 
 
 def rectangles(page):
