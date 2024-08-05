@@ -65,3 +65,17 @@ Source day (document, UTC) 2024-08-06 · Analysis written 2026-12-23
 
 Selection, visible feedback and a text receipt formed a complete review path. Treat automated selection and live spreadsheet updates as proposals at this point.
 
+<a id="d16"></a>
+## D16 · Group selections by drawing
+
+Source day (discussion, UTC) 2024-08-06 · Analysis written 2026-12-23
+
+A separate receipt limits mixing across drawings. Append twice to one drawing and once to another to expose both overwrites and accidental duplication.
+
+<a id="d21"></a>
+## D21 · Check repeated receipt imports
+
+Source day (discussion, UTC) 2024-10-08 · Analysis written 2026-12-23
+
+A drawing heading preserves context while a growing file can replay old selections. Import once, append a block and compare the first block’s count after reimport.
+

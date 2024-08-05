@@ -50,3 +50,12 @@ def parse(sheet, page, text):
            or re.search(r"[\x00-\x1f]", line) for line in lines[1:]):
         raise ValueError("Select one pole at a time and check the component lines")
     return Item(sheet, page, lines[0], int(header[1]), tuple(lines[1:]))
+
+
+def receipts(items, folder):
+    groups = {}
+    for item in items:
+        groups.setdefault(item.sheet, []).append("\n".join((item.header, *item.parts)))
+    for index, (sheet, blocks) in enumerate(groups.items(), 1):
+        with (folder / f"{index:03}-{sheet}.txt").open("x", encoding="utf8") as out:
+            out.write("\n\n".join(blocks) + "\n")

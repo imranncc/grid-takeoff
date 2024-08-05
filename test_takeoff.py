@@ -77,3 +77,8 @@ class Workflow(unittest.TestCase):
         for label in ("../folder", "", "A/B", "A\nB", "=2"):
             with self.assertRaises(ValueError):
                 self.item(sheet=label)
+
+    def test_receipts(self):
+        t.receipts([self.item(), self.item(sheet="B2"), self.item()], self.path)
+        self.assertEqual((self.path / "001-A1.txt").read_text().count("P007"), 2)
+        self.assertEqual((self.path / "002-B2.txt").read_text().count("P007"), 1)
