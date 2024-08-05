@@ -160,3 +160,11 @@ Risk. One model response may contain internal paragraph breaks.
 Observation. One multi-paragraph response produces bytes identical to two separate responses.
 
 [D15](decisions.md#d15) · [D16](decisions.md#d16)
+
+## 45 · Record duplicate selections after an operator retry
+
+Risk. A receipt has no identity for an individual request.
+
+Observation. Two identical submissions produce two occurrences of the same part.
+
+[D15](decisions.md#d15) · [D16](decisions.md#d16)
