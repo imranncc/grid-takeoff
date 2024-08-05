@@ -152,3 +152,11 @@ Risk. A named drawing can share its destination with unassigned results.
 Observation. Both writes use the same file despite different drawing contexts.
 
 [D10](decisions.md#d10) · [D15](decisions.md#d15) · [D16](decisions.md#d16)
+
+## 44 · Show why blank lines cannot count selections reliably
+
+Risk. One model response may contain internal paragraph breaks.
+
+Observation. One multi-paragraph response produces bytes identical to two separate responses.
+
+[D15](decisions.md#d15) · [D16](decisions.md#d16)
