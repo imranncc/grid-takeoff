@@ -82,3 +82,8 @@ class Workflow(unittest.TestCase):
         t.receipts([self.item(), self.item(sheet="B2"), self.item()], self.path)
         self.assertEqual((self.path / "001-A1.txt").read_text().count("P007"), 2)
         self.assertEqual((self.path / "002-B2.txt").read_text().count("P007"), 1)
+
+    def test_prevent_receipt_replacement(self):
+        t.receipts([self.item()], self.path)
+        with self.assertRaises(FileExistsError):
+            t.receipts([self.item()], self.path)
