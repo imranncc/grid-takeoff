@@ -144,3 +144,11 @@ Risk. The unnamed path reuses a previous receipt convention.
 Observation. A missing drawing ID appends to the shared file without clearing older records.
 
 [D10](decisions.md#d10) · [D15](decisions.md#d15) · [D16](decisions.md#d16)
+
+## 43 · Detect when a drawing name equals the default receipt stem
+
+Risk. A named drawing can share its destination with unassigned results.
+
+Observation. Both writes use the same file despite different drawing contexts.
+
+[D10](decisions.md#d10) · [D15](decisions.md#d15) · [D16](decisions.md#d16)
