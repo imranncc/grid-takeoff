@@ -128,3 +128,11 @@ Risk. Without drawing context a second selection might erase the first.
 Observation. Both lines share one file and a blank line separates submissions.
 
 [D10](decisions.md#d10) · [D15](decisions.md#d15)
+
+## 41 · Compare receipt filenames across drawings
+
+Risk. An operator can change drawings and later return to the first one.
+
+Observation. The second drawing receives its own text while the first appends in order.
+
+[D15](decisions.md#d15) · [D16](decisions.md#d16) · [D21](decisions.md#d21)
