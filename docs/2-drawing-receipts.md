@@ -136,3 +136,11 @@ Risk. An operator can change drawings and later return to the first one.
 Observation. The second drawing receives its own text while the first appends in order.
 
 [D15](decisions.md#d15) · [D16](decisions.md#d16) · [D21](decisions.md#d21)
+
+## 42 · Locate fallback text after an unidentified drawing
+
+Risk. The unnamed path reuses a previous receipt convention.
+
+Observation. A missing drawing ID appends to the shared file without clearing older records.
+
+[D10](decisions.md#d10) · [D15](decisions.md#d15) · [D16](decisions.md#d16)
