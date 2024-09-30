@@ -79,3 +79,10 @@ Source day (discussion, UTC) 2024-10-08 · Analysis written 2026-12-23
 
 A drawing heading preserves context while a growing file can replay old selections. Import once, append a block and compare the first block’s count after reimport.
 
+<a id="d18"></a>
+## D18 · Preserve the whole reply in one cell
+
+Source day (discussion, UTC) 2024-09-30 · Analysis written 2026-12-23
+
+One row keeps a submission intact but makes part lookup awkward. Reopen a multiline example and count physical rows before splitting it.
+

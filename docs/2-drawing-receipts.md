@@ -168,3 +168,11 @@ Risk. A receipt has no identity for an individual request.
 Observation. Two identical submissions produce two occurrences of the same part.
 
 [D15](decisions.md#d15) · [D16](decisions.md#d16)
+
+## 46 · Document the single-row import of a receipt
+
+Risk. Splitting a response before export changes which fields stay together.
+
+Observation. The first row preserves the drawing, complete text, date and optional data.
+
+[D18](decisions.md#d18)
