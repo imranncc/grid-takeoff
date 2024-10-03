@@ -176,3 +176,11 @@ Risk. Splitting a response before export changes which fields stay together.
 Observation. The first row preserves the drawing, complete text, date and optional data.
 
 [D18](decisions.md#d18)
+
+## 47 · Inspect a whitespace-based receipt import
+
+Risk. Part descriptions and ratings can become separate columns.
+
+Observation. P1 and its parenthesized label occupy different cells.
+
+[D19](decisions.md#d19)

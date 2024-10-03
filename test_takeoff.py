@@ -87,3 +87,7 @@ class Workflow(unittest.TestCase):
         t.receipts([self.item()], self.path)
         with self.assertRaises(FileExistsError):
             t.receipts([self.item()], self.path)
+
+    def test_unicode(self):
+        t.receipts([self.item("P1\n10 Ω fuse")], self.path)
+        self.assertEqual((self.path / "001-A1.txt").read_text(), "P1\n10 Ω fuse\n")
