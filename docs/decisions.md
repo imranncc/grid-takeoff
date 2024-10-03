@@ -93,3 +93,10 @@ Source day (discussion, UTC) 2024-10-03 · Analysis written 2026-12-23
 
 Splitting on spaces makes columns cheaply. A two-word part name exposes the cost when spaces also belong to the value.
 
+<a id="d20"></a>
+## D20 · Probe blank lines as boundaries
+
+Source day (discussion, UTC) 2024-10-03 · Analysis written 2026-12-23
+
+Vertical blocks preserve spaces inside a line. Insert a paragraph break within one selection and check whether a second item appears.
+
