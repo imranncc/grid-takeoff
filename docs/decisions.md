@@ -86,3 +86,10 @@ Source day (discussion, UTC) 2024-09-30 · Analysis written 2026-12-23
 
 One row keeps a submission intact but makes part lookup awkward. Reopen a multiline example and count physical rows before splitting it.
 
+<a id="d19"></a>
+## D19 · Probe whitespace as a delimiter
+
+Source day (discussion, UTC) 2024-10-03 · Analysis written 2026-12-23
+
+Splitting on spaces makes columns cheaply. A two-word part name exposes the cost when spaces also belong to the value.
+
