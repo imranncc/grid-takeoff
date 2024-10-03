@@ -184,3 +184,11 @@ Risk. Part descriptions and ratings can become separate columns.
 Observation. P1 and its parenthesized label occupy different cells.
 
 [D19](decisions.md#d19)
+
+## 48 · Compare blank-line column breaks with token splitting
+
+Risk. The receipt separator now controls column placement.
+
+Observation. A multiword rating stays intact while the next block moves to C2.
+
+[D20](decisions.md#d20)
