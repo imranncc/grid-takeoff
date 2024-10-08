@@ -192,3 +192,11 @@ Risk. The receipt separator now controls column placement.
 Observation. A multiword rating stays intact while the next block moves to C2.
 
 [D20](decisions.md#d20)
+
+## 49 · Track an October drawing label across a receipt reimport
+
+Risk. Reading the full receipt on every update duplicates prior columns.
+
+Observation. A1 carries the drawing label and P1 appears in both B2 and C2.
+
+[D21](decisions.md#d21)
