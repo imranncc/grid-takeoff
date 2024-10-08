@@ -18,6 +18,12 @@ class Examples(unittest.TestCase):
         self.assertEqual((first + growing).count("A clamp"), 2)
         self.assertEqual((first + growing[len(first):]).count("A clamp"), 1)
         self.assertNotEqual("A clamp".split(), ["A clamp"])
+    def test_contrast_and_clipping(self):
+        samples = [0, 90, 150, 255]
+        stretch = [max(0, min(255, 120 + 2 * (s - 120))) for s in samples]
+        self.assertEqual(stretch, [0, 60, 180, 255])
+        self.assertGreater(stretch[2] - stretch[1], samples[2] - samples[1])
+        self.assertLess(stretch[0], abs(120 + 2 * (samples[0] - 120)))
 
 class Guide(unittest.TestCase):
     def test_case_links(self):
