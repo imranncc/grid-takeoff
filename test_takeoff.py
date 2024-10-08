@@ -91,3 +91,8 @@ class Workflow(unittest.TestCase):
     def test_unicode(self):
         t.receipts([self.item("P1\n10 Ω fuse")], self.path)
         self.assertEqual((self.path / "001-A1.txt").read_text(), "P1\n10 Ω fuse\n")
+
+    def test_scale(self):
+        self.assertEqual(t.raster(self.doc[0], (0, 0, 12, 10), 288).shape, (40, 48))
+        with self.assertRaises(ValueError):
+            t.raster(self.doc[0], (0, 0, 12, 10), 1200)

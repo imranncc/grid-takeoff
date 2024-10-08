@@ -100,3 +100,17 @@ Source day (discussion, UTC) 2024-10-03 · Analysis written 2026-12-23
 
 Vertical blocks preserve spaces inside a line. Insert a paragraph break within one selection and check whether a second item appears.
 
+<a id="d14"></a>
+## D14 · Separate selection from detection
+
+Source day (discussion, UTC) 2024-08-06 · Analysis written 2026-12-23
+
+The operator chose the region. Automatic proposals need their own missed-box and duplicate-box checks before replacing that choice.
+
+<a id="d17"></a>
+## D17 · Compare visible and embedded text
+
+Source day (discussion, UTC) 2024-08-08 · Analysis written 2026-12-23
+
+Resource extraction can recover covered material. Compare a rendered label with a hidden image and inspect repeated text before merging the two readings.
+

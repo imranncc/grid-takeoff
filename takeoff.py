@@ -59,3 +59,18 @@ def receipts(items, folder):
     for index, (sheet, blocks) in enumerate(groups.items(), 1):
         with (folder / f"{index:03}-{sheet}.txt").open("x", encoding="utf8") as out:
             out.write("\n\n".join(blocks) + "\n")
+import math
+import subprocess
+
+import cv2
+import numpy as np
+
+
+def raster(page, box, dpi=144):
+    area = pdf.Rect(box) & page.rect
+    if area.is_empty or not 72 <= dpi <= 400:
+        raise ValueError("Invalid crop or resolution")
+    if math.ceil(area.width * dpi / 72) * math.ceil(area.height * dpi / 72) > 32_000_000:
+        raise ValueError("Crop too large. Select a smaller region or lower the resolution")
+    pix = page.get_pixmap(clip=area, dpi=dpi, colorspace=pdf.csGRAY, alpha=False)
+    return np.frombuffer(pix.samples, dtype=np.uint8).reshape(pix.height, pix.width)
