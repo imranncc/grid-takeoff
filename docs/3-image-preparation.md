@@ -184,3 +184,11 @@ Risk. An empty prediction still contributes an extra line to the transcript.
 Observation. The result contains only the inserted newline.
 
 [D14](decisions.md#d14) · [D17](decisions.md#d17)
+
+## 73 · Check Unicode survival in a saved transcript
+
+Risk. The batch writer removes non-ASCII symbols. The OCR text writer uses another policy.
+
+Observation. The complete UTF-8 text reopens with the original electrical symbols.
+
+[D14](decisions.md#d14) · [D17](decisions.md#d17)
