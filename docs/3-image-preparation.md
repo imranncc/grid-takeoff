@@ -88,3 +88,11 @@ Risk. A one-pixel kernel leaves a gap unchanged even though two morphology opera
 Observation. Disabling both operations leaves identical output samples.
 
 [D07](decisions.md#d07)
+
+## 61 · Check line and word overlap in a supplied reply
+
+Risk. Some service responses expose both lines and the words inside them.
+
+Observation. Only LINE entries reach the text in response order.
+
+[D07](decisions.md#d07)
