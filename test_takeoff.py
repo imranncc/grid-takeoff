@@ -129,3 +129,8 @@ class Workflow(unittest.TestCase):
 
     def test_reverse(self):
         self.assertEqual(t.region(self.doc[0], (100, 50, -40, -20)), (0, 0, 100, 50))
+
+    def test_native_shortcut(self):
+        with patch.object(t, "ocr", side_effect=AssertionError):
+            self.assertIn("P27", t.read_box(self.doc[0], (270, 300, 30, 85)))
+            self.assertFalse(t.read_box(self.scan[0], (30, 85, 270, 300), "native"))

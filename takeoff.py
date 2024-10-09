@@ -111,3 +111,12 @@ def region(page, points):
     if area.width < 2 or area.height < 2:
         raise ValueError("Drag a larger box inside the sheet")
     return tuple(area)
+
+
+def read_box(page, points, mode="auto"):
+    area = region(page, points)
+    if mode != "ocr":
+        text = native(page, area)
+        if text or mode == "native":
+            return text
+    return ocr(raster(page, area, 288))
