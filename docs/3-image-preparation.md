@@ -56,3 +56,11 @@ Risk. The older path sends a thresholded image rather than the original pixels.
 Observation. A two-by-three RGB selection expands to eight by twelve with three channels.
 
 [D07](decisions.md#d07)
+
+## 57 · Determine which gray strokes become paper white
+
+Risk. Masking low saturation can remove faint conductor lines.
+
+Observation. Gray 99 stays dark and 100 becomes 255.
+
+[D07](decisions.md#d07)
