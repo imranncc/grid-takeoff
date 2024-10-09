@@ -168,3 +168,11 @@ Risk. An OCR response without a trailing newline can swallow the next page bound
 Observation. The next native label joins the OCR output directly.
 
 [D14](decisions.md#d14) · [D17](decisions.md#d17)
+
+## 71 · Expose a recognition failure after native text is available
+
+Risk. A late OCR failure can discard a successfully read heading.
+
+Observation. The exception propagates instead of returning the partial native string.
+
+[D14](decisions.md#d14) · [D17](decisions.md#d17)
