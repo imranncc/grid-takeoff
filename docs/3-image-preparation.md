@@ -128,3 +128,11 @@ Risk. A mocked OCR string cannot show whether the installed binary reads visible
 Observation. The image-only page yields the printed word TRANSFORMER using English language data.
 
 [D14](decisions.md#d14) · [D17](decisions.md#d17)
+
+## 66 · Compare a native heading with an embedded label
+
+Risk. Native-only extraction omits raster text.
+
+Observation. Native P14 precedes the real OCR result for TRANSFORMER.
+
+[D14](decisions.md#d14) · [D17](decisions.md#d17)
