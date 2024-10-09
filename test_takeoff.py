@@ -111,3 +111,9 @@ class Workflow(unittest.TestCase):
 
     def test_blank(self):
         self.assertFalse(t.contours(t.np.full((200, 200), 255, dtype="uint8"), 1))
+
+    def test_scale_independent_edges(self):
+        page = self.scan[0]
+        a,b = [t.contours(t.raster(page,page.rect,dpi),dpi/72) for dpi in [72,144]]
+        self.assertEqual(len(a),len(b))
+        self.assertLessEqual(max(abs(x-y) for x,y in zip(a[0],b[0])),1)
