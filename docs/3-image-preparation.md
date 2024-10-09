@@ -144,3 +144,11 @@ Risk. A searchable layer and its raster duplicate can double a part.
 Observation. Both copies survive the concatenation.
 
 [D14](decisions.md#d14) · [D17](decisions.md#d17)
+
+## 68 · Measure recognition of a visually covered image
+
+Risk. The extractor walks resources independently of their visible stacking order.
+
+Observation. An overlaid white rectangle hides the label from a rendered viewer but OCR still sees it.
+
+[D14](decisions.md#d14) · [D17](decisions.md#d17)
