@@ -128,3 +128,10 @@ Source day (discussion, UTC) 2024-07-27 · Analysis written 2026-12-23
 
 A selected region limits irrelevant detail. Inspect its decoded pixels first, then substitute a reply object for a mapping to isolate access errors.
 
+<a id="d11"></a>
+## D11 · Keep a coarse zoom baseline
+
+Source day (discussion, UTC) 2024-08-03 · Analysis written 2026-12-23
+
+An interaction change prompted a request to return to familiar controls. Compare step sizes at the same starting scale before drawing conclusions about hardware usability.
+
