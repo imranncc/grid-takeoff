@@ -40,3 +40,11 @@ Risk. Centering the bitmap would shift every selected rectangle.
 Observation. The image is anchored at the northwest corner at zero on both axes.
 
 [D11](decisions.md#d11) · [D14](decisions.md#d14)
+
+## 79 · Describe whole-step zoom limits
+
+Risk. An integer zoom step is coarse at low magnification.
+
+Observation. The older control doubles the initial unit scale and will not go below one.
+
+[D08](decisions.md#d08) · [D11](decisions.md#d11)
