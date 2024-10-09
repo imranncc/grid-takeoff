@@ -121,3 +121,10 @@ Source day (discussion, UTC) 2024-07-27 · Analysis written 2026-12-23
 
 A larger raster costs time and can erase a faint boundary. Compare neighboring gray samples before attributing a missing line to recognition.
 
+<a id="d08"></a>
+## D08 · Separate the crop from the reply reader
+
+Source day (discussion, UTC) 2024-07-27 · Analysis written 2026-12-23
+
+A selected region limits irrelevant detail. Inspect its decoded pixels first, then substitute a reply object for a mapping to isolate access errors.
+

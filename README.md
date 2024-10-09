@@ -5,3 +5,4 @@ This stage contains the available drawing functions, fictional fixtures and thei
 1. [Native text](docs/1-native-text.md)
 2. [Drawing receipts](docs/2-drawing-receipts.md)
 3. [Image preparation](docs/3-image-preparation.md)
+4. [Operator selection](docs/4-operator-selection.md)

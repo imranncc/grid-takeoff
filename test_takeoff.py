@@ -126,3 +126,6 @@ class Workflow(unittest.TestCase):
         with patch.object(t.subprocess, "run", side_effect=FileNotFoundError):
             with self.assertRaisesRegex(ValueError, "Tesseract"):
                 t.ocr(t.raster(self.doc[0], (0, 0, 30, 30)))
+
+    def test_reverse(self):
+        self.assertEqual(t.region(self.doc[0], (100, 50, -40, -20)), (0, 0, 100, 50))
