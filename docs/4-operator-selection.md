@@ -16,3 +16,11 @@ Risk. Canceling a dialog can reset a review in progress.
 Observation. The old page and zoom remain intact with no repaint.
 
 [D08](decisions.md#d08) · [D14](decisions.md#d14)
+
+## 76 · Trace the selected page into the scrollable canvas
+
+Risk. The canvas bounds need to reflect the rendered image size.
+
+Observation. At half scale the 460 by 320 point sheet becomes 230 by 160 pixels with a matching scroll region.
+
+[D11](decisions.md#d11) · [D14](decisions.md#d14)
