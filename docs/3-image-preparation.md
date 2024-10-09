@@ -80,3 +80,11 @@ Risk. A gray wash can survive contrast enhancement but disappear under the mask.
 Observation. A uniform 130 survives the Pillow path while the masked result becomes white.
 
 [D07](decisions.md#d07)
+
+## 60 · Check whether morphology closes a broken stroke
+
+Risk. A one-pixel kernel leaves a gap unchanged even though two morphology operations run.
+
+Observation. Disabling both operations leaves identical output samples.
+
+[D07](decisions.md#d07)
