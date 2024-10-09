@@ -88,3 +88,16 @@ def contours(image, scale):
         if all(max(abs(a - b) for a, b in zip(rect, old)) > 5 for old in boxes):
             boxes.append(rect)
     return sorted(boxes, key=lambda b: (b[1], b[0]))
+
+
+def ocr(image, layout=6):
+    ok, data = cv2.imencode(".png", image)
+    if not ok:
+        raise ValueError("Cannot encode crop")
+    try:
+        reply = subprocess.run(
+            ["tesseract", "stdin", "stdout", "-l", "eng", "--psm", str(layout)],
+            input=data.tobytes(), capture_output=True, timeout=45, check=True)
+    except (OSError, subprocess.SubprocessError) as exc:
+        raise ValueError("Local OCR failed. Check Tesseract and English data") from exc
+    return reply.stdout.decode("utf8").strip()

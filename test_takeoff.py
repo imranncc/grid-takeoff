@@ -117,3 +117,7 @@ class Workflow(unittest.TestCase):
         a,b = [t.contours(t.raster(page,page.rect,dpi),dpi/72) for dpi in [72,144]]
         self.assertEqual(len(a),len(b))
         self.assertLessEqual(max(abs(x-y) for x,y in zip(a[0],b[0])),1)
+
+    def test_actual_ocr(self):
+        text = t.ocr(t.raster(self.scan[0], (36, 92, 264, 290), 288))
+        self.assertEqual(text.splitlines(), ["P27", "CLAMP", "CLAMP", "SLEEVE"])

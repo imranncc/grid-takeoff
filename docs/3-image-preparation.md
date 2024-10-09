@@ -120,3 +120,11 @@ Risk. A native page should not incur an OCR call.
 Observation. The fixture supplies a P17 header through page text alone.
 
 [D14](decisions.md#d14) · [D17](decisions.md#d17)
+
+## 65 · Document a synthetic raster label read by Tesseract
+
+Risk. A mocked OCR string cannot show whether the installed binary reads visible marks.
+
+Observation. The image-only page yields the printed word TRANSFORMER using English language data.
+
+[D14](decisions.md#d14) · [D17](decisions.md#d17)
