@@ -128,3 +128,11 @@ Risk. An early return can leave a previous crop available for submission.
 Observation. The existing image remains after an attempted selection without a document.
 
 [D08](decisions.md#d08)
+
+## 90 · Separate view scale from the ninefold sampling multiplier
+
+Risk. Doubling the view zoom should change the sampled pixels for the same paper area.
+
+Observation. The second selection covers the same points and doubles each raster dimension.
+
+[D08](decisions.md#d08)
