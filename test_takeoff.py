@@ -108,3 +108,6 @@ class Workflow(unittest.TestCase):
         boxes = t.contours(t.raster(page, page.rect), 2)
         self.assertEqual(len(boxes), 2)
         self.assertAlmostEqual(boxes[1][0], 310, delta=2)
+
+    def test_blank(self):
+        self.assertFalse(t.contours(t.np.full((200, 200), 255, dtype="uint8"), 1))
