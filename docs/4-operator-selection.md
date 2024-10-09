@@ -152,3 +152,11 @@ Risk. The single-image path retains only one pending box.
 Observation. A narrow second clip replaces the first image rather than extending a list.
 
 [D08](decisions.md#d08)
+
+## 93 · Identify the source page when another page is visible
+
+Risk. The crop routine always indexes the first page.
+
+Observation. A black second page still yields the white first-page sample.
+
+[D08](decisions.md#d08)

@@ -137,3 +137,6 @@ class Workflow(unittest.TestCase):
 
     def test_right_edge(self):
         self.assertEqual(t.region(self.doc[0],(588,390,630,420)),(588,390,600,400))
+
+    def test_current_page(self):
+        self.assertEqual(t.read_box(self.doc[1],(0,0,250,70)), "DWG: GRID-2")
