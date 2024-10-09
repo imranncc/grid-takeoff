@@ -40,3 +40,11 @@ Risk. The two-pixel test cannot exercise an interior filter kernel.
 Observation. An interior dark pixel darkens more than contrast alone predicts.
 
 [D14](decisions.md#d14) · [D17](decisions.md#d17)
+
+## 55 · Trace where unreadable image data stops recognition
+
+Risk. A decode failure differs from an empty transcription.
+
+Observation. Pillow raises its image identification error on a truncated payload.
+
+[D14](decisions.md#d14) · [D17](decisions.md#d17)
