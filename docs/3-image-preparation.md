@@ -72,3 +72,11 @@ Risk. Swapping the red and blue weights changes which colored lines survive.
 Observation. A red source pixel becomes darker than a blue source pixel.
 
 [D07](decisions.md#d07)
+
+## 59 · Compare two cleanup paths on a pale uniform mark
+
+Risk. A gray wash can survive contrast enhancement but disappear under the mask.
+
+Observation. A uniform 130 survives the Pillow path while the masked result becomes white.
+
+[D07](decisions.md#d07)
