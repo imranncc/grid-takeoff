@@ -176,3 +176,11 @@ Risk. A late OCR failure can discard a successfully read heading.
 Observation. The exception propagates instead of returning the partial native string.
 
 [D14](decisions.md#d14) · [D17](decisions.md#d17)
+
+## 72 · Separate an empty OCR result from a page without images
+
+Risk. An empty prediction still contributes an extra line to the transcript.
+
+Observation. The result contains only the inserted newline.
+
+[D14](decisions.md#d14) · [D17](decisions.md#d17)
