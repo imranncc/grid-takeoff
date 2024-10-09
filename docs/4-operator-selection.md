@@ -72,3 +72,11 @@ Risk. The handler can abandon a nonzero page during a scale change.
 Observation. Both controls explicitly repaint page zero even when another page is active.
 
 [D11](decisions.md#d11)
+
+## 83 · Map a scrolled press to canvas coordinates
+
+Risk. Screen positions omit horizontal and vertical scroll offsets.
+
+Observation. The new rectangle starts at the translated point with a red outline.
+
+[D08](decisions.md#d08) · [D12](decisions.md#d12) · [D15](decisions.md#d15)

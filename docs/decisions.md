@@ -135,3 +135,10 @@ Source day (discussion, UTC) 2024-08-03 · Analysis written 2026-12-23
 
 An interaction change prompted a request to return to familiar controls. Compare step sizes at the same starting scale before drawing conclusions about hardware usability.
 
+<a id="d12"></a>
+## D12 · Reset selection feedback
+
+Source day (discussion, UTC) 2024-08-03 · Analysis written 2026-12-23
+
+A new drag can retain the last success signal. Check the display at press, release and failed crop so the previous result cannot stand in for a new one.
+
