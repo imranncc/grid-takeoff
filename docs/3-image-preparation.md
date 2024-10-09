@@ -104,3 +104,11 @@ Risk. The cleanup rule treats a line containing only one as noise.
 Observation. The standalone digit is removed while 11 and 1A survive.
 
 [D07](decisions.md#d07)
+
+## 63 · Distinguish a response with no lines from a missing block list
+
+Risk. An empty answer could conceal an invalid reply shape.
+
+Observation. Empty Blocks yields empty text while a missing Blocks key raises KeyError.
+
+[D07](decisions.md#d07)
