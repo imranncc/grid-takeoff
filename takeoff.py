@@ -74,3 +74,17 @@ def raster(page, box, dpi=144):
         raise ValueError("Crop too large. Select a smaller region or lower the resolution")
     pix = page.get_pixmap(clip=area, dpi=dpi, colorspace=pdf.csGRAY, alpha=False)
     return np.frombuffer(pix.samples, dtype=np.uint8).reshape(pix.height, pix.width)
+
+
+def contours(image, scale):
+    mask = cv2.threshold(image, 0, 255, cv2.THRESH_BINARY_INV | cv2.THRESH_OTSU)[1]
+    edges = cv2.findContours(mask, cv2.RETR_LIST, cv2.CHAIN_APPROX_SIMPLE)[0]
+    boxes = []
+    for contour in sorted(edges, key=cv2.contourArea, reverse=True):
+        x, y, w, h = cv2.boundingRect(contour)
+        if w < 45 * scale or h < 25 * scale or cv2.contourArea(contour) < .86 * w * h:
+            continue
+        rect = tuple(v / scale for v in (x, y, x + w, y + h))
+        if all(max(abs(a - b) for a, b in zip(rect, old)) > 5 for old in boxes):
+            boxes.append(rect)
+    return sorted(boxes, key=lambda b: (b[1], b[0]))
