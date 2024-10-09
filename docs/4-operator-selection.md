@@ -104,3 +104,11 @@ Risk. A mouse-up position can differ from the last drag event.
 Observation. The crop receives the final canvas coordinates and the original anchor.
 
 [D12](decisions.md#d12)
+
+## 87 · Compare the selected bitmap with an independent page clip
+
+Risk. An incorrect view scale can select the wrong item at the correct dimensions.
+
+Observation. Every RGB sample matches the page rectangle at 1.5 times zoom.
+
+[D08](decisions.md#d08)
