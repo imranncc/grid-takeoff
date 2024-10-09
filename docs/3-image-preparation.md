@@ -160,3 +160,11 @@ Risk. Scanning page zero alone would silently omit later labels.
 Observation. The OCR stub sees two grayscale images in page order with English selected.
 
 [D14](decisions.md#d14) · [D17](decisions.md#d17)
+
+## 70 · Inspect the separator between OCR and native text
+
+Risk. An OCR response without a trailing newline can swallow the next page boundary.
+
+Observation. The next native label joins the OCR output directly.
+
+[D14](decisions.md#d14) · [D17](decisions.md#d17)

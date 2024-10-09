@@ -121,3 +121,8 @@ class Workflow(unittest.TestCase):
     def test_actual_ocr(self):
         text = t.ocr(t.raster(self.scan[0], (36, 92, 264, 290), 288))
         self.assertEqual(text.splitlines(), ["P27", "CLAMP", "CLAMP", "SLEEVE"])
+
+    def test_missing_binary(self):
+        with patch.object(t.subprocess, "run", side_effect=FileNotFoundError):
+            with self.assertRaisesRegex(ValueError, "Tesseract"):
+                t.ocr(t.raster(self.doc[0], (0, 0, 30, 30)))
