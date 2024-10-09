@@ -144,3 +144,11 @@ Risk. Negative extents are passed directly to the renderer.
 Observation. The reversed clip yields a zero-size image. Encoding that image fails later.
 
 [D08](decisions.md#d08)
+
+## 92 · Check which single selection survives a second drag
+
+Risk. The single-image path retains only one pending box.
+
+Observation. A narrow second clip replaces the first image rather than extending a list.
+
+[D08](decisions.md#d08)
