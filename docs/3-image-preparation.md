@@ -24,3 +24,11 @@ Risk. Increasing contrast can collapse two distinct bright labels.
 Observation. Two highlight levels both become white after enhancement.
 
 [D14](decisions.md#d14) · [D17](decisions.md#d17)
+
+## 53 · Compare one gray under two background tones
+
+Risk. Contrast is relative to the image mean. Identical ink can change when the crop changes.
+
+Observation. The same center gray is brighter against black than against white.
+
+[D14](decisions.md#d14) · [D17](decisions.md#d17)
