@@ -48,3 +48,11 @@ Risk. An integer zoom step is coarse at low magnification.
 Observation. The older control doubles the initial unit scale and will not go below one.
 
 [D08](decisions.md#d08) · [D11](decisions.md#d11)
+
+## 80 · Compare multiplicative zoom against whole steps
+
+Risk. The two versions diverge even from the same starting value.
+
+Observation. At zoom two the revised control reaches 2.5 and returns to two after zooming out.
+
+[D11](decisions.md#d11)
