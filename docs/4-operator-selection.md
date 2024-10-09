@@ -136,3 +136,11 @@ Risk. Doubling the view zoom should change the sampled pixels for the same paper
 Observation. The second selection covers the same points and doubles each raster dimension.
 
 [D08](decisions.md#d08)
+
+## 91 · Explain why a reversed single-box drag fails
+
+Risk. Negative extents are passed directly to the renderer.
+
+Observation. The reversed clip yields a zero-size image. Encoding that image fails later.
+
+[D08](decisions.md#d08)
