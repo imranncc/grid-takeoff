@@ -80,3 +80,11 @@ Risk. Screen positions omit horizontal and vertical scroll offsets.
 Observation. The new rectangle starts at the translated point with a red outline.
 
 [D08](decisions.md#d08) · [D12](decisions.md#d12) · [D15](decisions.md#d15)
+
+## 84 · Check selection feedback after a new press
+
+Risk. The prior box can stay green while a different target is being chosen.
+
+Observation. Pressing again deletes the old box and sets the LED to red.
+
+[D12](decisions.md#d12) · [D15](decisions.md#d15)
