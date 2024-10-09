@@ -120,3 +120,11 @@ Risk. A selection starting outside the paper should not invent a margin.
 Observation. The visible 12 by 10 point intersection renders as 108 by 90 pixels.
 
 [D08](decisions.md#d08)
+
+## 89 · Check stored pixels when the document disappears
+
+Risk. An early return can leave a previous crop available for submission.
+
+Observation. The existing image remains after an attempted selection without a document.
+
+[D08](decisions.md#d08)
