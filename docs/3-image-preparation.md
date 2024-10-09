@@ -152,3 +152,11 @@ Risk. The extractor walks resources independently of their visible stacking orde
 Observation. An overlaid white rectangle hides the label from a rendered viewer but OCR still sees it.
 
 [D14](decisions.md#d14) · [D17](decisions.md#d17)
+
+## 69 · Follow image references across page boundaries
+
+Risk. Scanning page zero alone would silently omit later labels.
+
+Observation. The OCR stub sees two grayscale images in page order with English selected.
+
+[D14](decisions.md#d14) · [D17](decisions.md#d17)
