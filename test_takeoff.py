@@ -134,3 +134,6 @@ class Workflow(unittest.TestCase):
         with patch.object(t, "ocr", side_effect=AssertionError):
             self.assertIn("P27", t.read_box(self.doc[0], (270, 300, 30, 85)))
             self.assertFalse(t.read_box(self.scan[0], (30, 85, 270, 300), "native"))
+
+    def test_right_edge(self):
+        self.assertEqual(t.region(self.doc[0],(588,390,630,420)),(588,390,600,400))

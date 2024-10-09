@@ -112,3 +112,11 @@ Risk. An incorrect view scale can select the wrong item at the correct dimension
 Observation. Every RGB sample matches the page rectangle at 1.5 times zoom.
 
 [D08](decisions.md#d08)
+
+## 88 · Measure clipping at the page edge
+
+Risk. A selection starting outside the paper should not invent a margin.
+
+Observation. The visible 12 by 10 point intersection renders as 108 by 90 pixels.
+
+[D08](decisions.md#d08)
