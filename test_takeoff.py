@@ -96,3 +96,9 @@ class Workflow(unittest.TestCase):
         self.assertEqual(t.raster(self.doc[0], (0, 0, 12, 10), 288).shape, (40, 48))
         with self.assertRaises(ValueError):
             t.raster(self.doc[0], (0, 0, 12, 10), 1200)
+
+    def test_pixel_limit(self):
+        with t.pdf.open() as doc:
+            page = doc.new_page(width=9000, height=9000)
+            with self.assertRaisesRegex(ValueError,"large"):
+                t.raster(page,page.rect)
