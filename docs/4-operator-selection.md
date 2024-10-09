@@ -24,3 +24,11 @@ Risk. The canvas bounds need to reflect the rendered image size.
 Observation. At half scale the 460 by 320 point sheet becomes 230 by 160 pixels with a matching scroll region.
 
 [D11](decisions.md#d11) · [D14](decisions.md#d14)
+
+## 77 · Compare redraw behavior between the two page renderers
+
+Risk. Leaving old image objects on a canvas can retain selections from another sheet.
+
+Observation. The display method deletes existing items first. The render helper creates another item without deletion.
+
+[D11](decisions.md#d11) · [D14](decisions.md#d14)
