@@ -96,3 +96,11 @@ Risk. Some service responses expose both lines and the words inside them.
 Observation. Only LINE entries reach the text in response order.
 
 [D07](decisions.md#d07)
+
+## 62 · Check the loss of standalone quantity lines
+
+Risk. The cleanup rule treats a line containing only one as noise.
+
+Observation. The standalone digit is removed while 11 and 1A survive.
+
+[D07](decisions.md#d07)
