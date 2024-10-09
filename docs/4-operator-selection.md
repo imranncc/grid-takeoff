@@ -56,3 +56,11 @@ Risk. The two versions diverge even from the same starting value.
 Observation. At zoom two the revised control reaches 2.5 and returns to two after zooming out.
 
 [D11](decisions.md#d11)
+
+## 81 · Check zoom overshoot at both scale guards
+
+Risk. Guarding before multiplication does not clamp the resulting scale.
+
+Observation. Starting at seven reaches 8.75. Starting at 0.6 drops below one half.
+
+[D11](decisions.md#d11)
