@@ -64,3 +64,11 @@ Risk. Guarding before multiplication does not clamp the resulting scale.
 Observation. Starting at seven reaches 8.75. Starting at 0.6 drops below one half.
 
 [D11](decisions.md#d11)
+
+## 82 · Trace the page selected by a zoom event
+
+Risk. The handler can abandon a nonzero page during a scale change.
+
+Observation. Both controls explicitly repaint page zero even when another page is active.
+
+[D11](decisions.md#d11)
