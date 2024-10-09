@@ -32,3 +32,11 @@ Risk. Contrast is relative to the image mean. Identical ink can change when the 
 Observation. The same center gray is brighter against black than against white.
 
 [D14](decisions.md#d14) · [D17](decisions.md#d17)
+
+## 54 · Separate the sharpening effect from the contrast adjustment
+
+Risk. The two-pixel test cannot exercise an interior filter kernel.
+
+Observation. An interior dark pixel darkens more than contrast alone predicts.
+
+[D14](decisions.md#d14) · [D17](decisions.md#d17)
