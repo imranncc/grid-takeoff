@@ -136,3 +136,11 @@ Risk. Native-only extraction omits raster text.
 Observation. Native P14 precedes the real OCR result for TRANSFORMER.
 
 [D14](decisions.md#d14) · [D17](decisions.md#d17)
+
+## 67 · Detect overlapping text layers in the OCR transcript
+
+Risk. A searchable layer and its raster duplicate can double a part.
+
+Observation. Both copies survive the concatenation.
+
+[D14](decisions.md#d14) · [D17](decisions.md#d17)
