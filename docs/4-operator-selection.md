@@ -32,3 +32,11 @@ Risk. Leaving old image objects on a canvas can retain selections from another s
 Observation. The display method deletes existing items first. The render helper creates another item without deletion.
 
 [D11](decisions.md#d11) · [D14](decisions.md#d14)
+
+## 78 · Check which point anchors the displayed drawing
+
+Risk. Centering the bitmap would shift every selected rectangle.
+
+Observation. The image is anchored at the northwest corner at zero on both axes.
+
+[D11](decisions.md#d11) · [D14](decisions.md#d14)
