@@ -101,3 +101,13 @@ def ocr(image, layout=6):
     except (OSError, subprocess.SubprocessError) as exc:
         raise ValueError("Local OCR failed. Check Tesseract and English data") from exc
     return reply.stdout.decode("utf8").strip()
+
+
+def region(page, points):
+    x, y, u, v = points
+    if not all(math.isfinite(n) for n in points):
+        raise ValueError("Invalid coordinates")
+    area = pdf.Rect(min(x, u), min(y, v), max(x, u), max(y, v)) & page.rect
+    if area.width < 2 or area.height < 2:
+        raise ValueError("Drag a larger box inside the sheet")
+    return tuple(area)

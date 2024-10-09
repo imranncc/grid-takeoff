@@ -24,6 +24,14 @@ class Examples(unittest.TestCase):
         self.assertEqual(stretch, [0, 60, 180, 255])
         self.assertGreater(stretch[2] - stretch[1], samples[2] - samples[1])
         self.assertLess(stretch[0], abs(120 + 2 * (samples[0] - 120)))
+    def test_drag_direction(self):
+        def area(start, end):
+            return max(0, end[0] - start[0]) * max(0, end[1] - start[1])
+        a, b = (3, 2), (15, 12)
+        self.assertEqual(area(a, b), 120)
+        self.assertEqual(area(b, a), 0)
+        corners = [sorted(axis) for axis in zip(b, a)]
+        self.assertEqual(area(*zip(*corners)), 120)
 
 class Guide(unittest.TestCase):
     def test_case_links(self):
