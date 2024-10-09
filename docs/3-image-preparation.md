@@ -112,3 +112,11 @@ Risk. An empty answer could conceal an invalid reply shape.
 Observation. Empty Blocks yields empty text while a missing Blocks key raises KeyError.
 
 [D07](decisions.md#d07)
+
+## 64 · Explain when native text avoids recognition
+
+Risk. A native page should not incur an OCR call.
+
+Observation. The fixture supplies a P17 header through page text alone.
+
+[D14](decisions.md#d14) · [D17](decisions.md#d17)
