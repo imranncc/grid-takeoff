@@ -96,3 +96,11 @@ Risk. A drag can drift when the origin is recomputed on every motion.
 Observation. Two motion events keep the same start and update only the opposite corner.
 
 [D12](decisions.md#d12)
+
+## 86 · Compare release coordinates with the last motion event
+
+Risk. A mouse-up position can differ from the last drag event.
+
+Observation. The crop receives the final canvas coordinates and the original anchor.
+
+[D12](decisions.md#d12)
