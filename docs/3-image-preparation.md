@@ -64,3 +64,11 @@ Risk. Masking low saturation can remove faint conductor lines.
 Observation. Gray 99 stays dark and 100 becomes 255.
 
 [D07](decisions.md#d07)
+
+## 58 · Compare RGB inputs under the BGR conversion
+
+Risk. Swapping the red and blue weights changes which colored lines survive.
+
+Observation. A red source pixel becomes darker than a blue source pixel.
+
+[D07](decisions.md#d07)
