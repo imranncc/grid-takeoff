@@ -48,3 +48,11 @@ Risk. A decode failure differs from an empty transcription.
 Observation. Pillow raises its image identification error on a truncated payload.
 
 [D14](decisions.md#d14) · [D17](decisions.md#d17)
+
+## 56 · Measure the raster expansion before document recognition
+
+Risk. The older path sends a thresholded image rather than the original pixels.
+
+Observation. A two-by-three RGB selection expands to eight by twelve with three channels.
+
+[D07](decisions.md#d07)

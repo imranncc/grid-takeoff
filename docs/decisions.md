@@ -114,3 +114,10 @@ Source day (discussion, UTC) 2024-08-08 · Analysis written 2026-12-23
 
 Resource extraction can recover covered material. Compare a rendered label with a hidden image and inspect repeated text before merging the two readings.
 
+<a id="d07"></a>
+## D07 · Measure preprocessing on a single stroke
+
+Source day (discussion, UTC) 2024-07-27 · Analysis written 2026-12-23
+
+A larger raster costs time and can erase a faint boundary. Compare neighboring gray samples before attributing a missing line to recognition.
+

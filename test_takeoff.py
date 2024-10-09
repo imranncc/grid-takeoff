@@ -102,3 +102,9 @@ class Workflow(unittest.TestCase):
             page = doc.new_page(width=9000, height=9000)
             with self.assertRaisesRegex(ValueError,"large"):
                 t.raster(page,page.rect)
+
+    def test_raster_edges(self):
+        page = self.scan[0]
+        boxes = t.contours(t.raster(page, page.rect), 2)
+        self.assertEqual(len(boxes), 2)
+        self.assertAlmostEqual(boxes[1][0], 310, delta=2)
