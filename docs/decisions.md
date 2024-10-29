@@ -142,3 +142,10 @@ Source day (discussion, UTC) 2024-08-03 · Analysis written 2026-12-23
 
 A new drag can retain the last success signal. Check the display at press, release and failed crop so the previous result cannot stand in for a new one.
 
+<a id="d32"></a>
+## D32 · Keep selection order explicit
+
+Source day (discussion, UTC) 2024-10-30 · Analysis written 2026-12-23
+
+Batching saves repeated submission steps. Reverse one drag and add a zero-width selection to see whether valid regions keep their order.
+

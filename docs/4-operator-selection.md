@@ -160,3 +160,11 @@ Risk. The crop routine always indexes the first page.
 Observation. A black second page still yields the white first-page sample.
 
 [D08](decisions.md#d08)
+
+## 94 · Contrast reverse drags in the multi-box path
+
+Risk. The earlier path failed on inverted bounds.
+
+Observation. Dragging in opposite directions produces identical crops in selection order.
+
+[D32](decisions.md#d32)

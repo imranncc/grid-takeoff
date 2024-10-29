@@ -140,3 +140,7 @@ class Workflow(unittest.TestCase):
 
     def test_current_page(self):
         self.assertEqual(t.read_box(self.doc[1],(0,0,250,70)), "DWG: GRID-2")
+
+    def test_reading_direction(self):
+        self.assertEqual(t.read_box(self.doc[1],(310,85,550,300)),
+                         t.read_box(self.doc[1],(550,300,310,85)))
