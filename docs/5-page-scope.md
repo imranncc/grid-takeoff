@@ -40,3 +40,11 @@ Risk. Leading narrative can become a false box header.
 Observation. Outer whitespace is stripped while the preface and emphasis remain.
 
 [D09](decisions.md#d09) · [D13](decisions.md#d13)
+
+## 104 · Check whether response handling normalizes O and zero
+
+Risk. Prompt instructions can be mistaken for deterministic normalization.
+
+Observation. The reply reader retains both spellings exactly.
+
+[D09](decisions.md#d09) · [D13](decisions.md#d13) · [D23](decisions.md#d23)

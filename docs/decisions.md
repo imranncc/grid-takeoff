@@ -163,3 +163,10 @@ Source day (discussion, UTC) 2024-08-03 · Analysis written 2026-12-23
 
 Asterisks are useful for presentation and risky in a lookup key. Compare exact matching before and after decoration while keeping the underlying characters fixed.
 
+<a id="d23"></a>
+## D23 · Preserve ambiguous characters
+
+Source day (discussion, UTC) 2024-10-08 · Analysis written 2026-12-23
+
+Letter O and digit zero can identify different entries. Compare both spellings before normalization and flag any collapse into one key.
+
