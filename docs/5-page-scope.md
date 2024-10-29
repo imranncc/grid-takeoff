@@ -32,3 +32,11 @@ Risk. A missing candidate never reaches text trimming.
 Observation. An empty list raises IndexError while whitespace alone returns an empty string.
 
 [D09](decisions.md#d09) · [D13](decisions.md#d13)
+
+## 103 · Trace commentary and markup into the receipt
+
+Risk. Leading narrative can become a false box header.
+
+Observation. Outer whitespace is stripped while the preface and emphasis remain.
+
+[D09](decisions.md#d09) · [D13](decisions.md#d13)
