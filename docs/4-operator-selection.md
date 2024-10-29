@@ -168,3 +168,11 @@ Risk. The earlier path failed on inverted bounds.
 Observation. Dragging in opposite directions produces identical crops in selection order.
 
 [D32](decisions.md#d32)
+
+## 95 · Check a click with no selection area
+
+Risk. A zero-width selection should not add a transcription request.
+
+Observation. A point click and a vertical line both leave the pending image list empty.
+
+[D12](decisions.md#d12) · [D32](decisions.md#d32)
