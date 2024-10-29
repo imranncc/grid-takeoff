@@ -184,3 +184,11 @@ Risk. An out-of-page proposal can fail after a good image has been collected.
 Observation. The good image and an empty image are both queued without warning.
 
 [D12](decisions.md#d12) · [D32](decisions.md#d32)
+
+## 97 · Compare completed rectangles with queued images
+
+Risk. The release handler stores a rectangle even if image generation was skipped.
+
+Observation. Releasing without movement records a rectangle but leaves the image queue empty.
+
+[D12](decisions.md#d12) · [D32](decisions.md#d32)
