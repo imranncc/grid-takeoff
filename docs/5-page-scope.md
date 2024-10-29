@@ -24,3 +24,11 @@ Risk. An SDK shape change can look like an extraction failure.
 Observation. An object reply now succeeds while the earlier mapping fails.
 
 [D09](decisions.md#d09) · [D13](decisions.md#d13) · [D21](decisions.md#d21)
+
+## 102 · Distinguish a missing completion from an empty string
+
+Risk. A missing candidate never reaches text trimming.
+
+Observation. An empty list raises IndexError while whitespace alone returns an empty string.
+
+[D09](decisions.md#d09) · [D13](decisions.md#d13)
