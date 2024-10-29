@@ -156,3 +156,10 @@ Source day (discussion, UTC) 2024-07-27 · Analysis written 2026-12-23
 
 Getting text back leaves formatting unresolved. Compare a bare label with a sentence containing that label and inspect which value reaches the header.
 
+<a id="d13"></a>
+## D13 · Challenge decorated identifiers
+
+Source day (discussion, UTC) 2024-08-03 · Analysis written 2026-12-23
+
+Asterisks are useful for presentation and risky in a lookup key. Compare exact matching before and after decoration while keeping the underlying characters fixed.
+

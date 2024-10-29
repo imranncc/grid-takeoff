@@ -16,3 +16,11 @@ Risk. The earliest caller expects nested mappings.
 Observation. A dictionary yields stripped text and an attribute-based reply raises TypeError.
 
 [D08](decisions.md#d08) · [D09](decisions.md#d09)
+
+## 101 · Compare the later attribute-based reply reader
+
+Risk. An SDK shape change can look like an extraction failure.
+
+Observation. An object reply now succeeds while the earlier mapping fails.
+
+[D09](decisions.md#d09) · [D13](decisions.md#d13) · [D21](decisions.md#d21)
