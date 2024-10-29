@@ -192,3 +192,11 @@ Risk. The release handler stores a rectangle even if image generation was skippe
 Observation. Releasing without movement records a rectangle but leaves the image queue empty.
 
 [D12](decisions.md#d12) · [D32](decisions.md#d32)
+
+## 98 · Trace events without an active rectangle
+
+Risk. A second release can otherwise duplicate work from the last selection.
+
+Observation. Neither canvas movement nor a crop occurs until a rectangle exists.
+
+[D12](decisions.md#d12) · [D32](decisions.md#d32)
