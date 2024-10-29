@@ -176,3 +176,11 @@ Risk. A zero-width selection should not add a transcription request.
 Observation. A point click and a vertical line both leave the pending image list empty.
 
 [D12](decisions.md#d12) · [D32](decisions.md#d32)
+
+## 96 · Track an off-page crop through the selection queue
+
+Risk. An out-of-page proposal can fail after a good image has been collected.
+
+Observation. The good image and an empty image are both queued without warning.
+
+[D12](decisions.md#d12) · [D32](decisions.md#d32)
