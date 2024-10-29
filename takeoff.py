@@ -120,3 +120,13 @@ def read_box(page, points, mode="auto"):
         if text or mode == "native":
             return text
     return ocr(raster(page, area, 288))
+
+
+def candidates(page, mode):
+    boxes = rectangles(page) if mode != "ocr" else []
+    if not boxes and mode != "native":
+        dpi = max(72, min(144, int(72 * math.sqrt(28_000_000 / page.rect.get_area()))))
+        boxes = contours(raster(page, page.rect, dpi), dpi / 72)
+    for box in boxes:
+        inset = tuple(pdf.Rect(box) + (3, 3, -3, -3))
+        yield inset, read_box(page, inset, mode)

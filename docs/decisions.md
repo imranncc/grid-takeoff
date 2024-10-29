@@ -149,3 +149,10 @@ Source day (discussion, UTC) 2024-10-30 · Analysis written 2026-12-23
 
 Batching saves repeated submission steps. Reverse one drag and add a zero-width selection to see whether valid regions keep their order.
 
+<a id="d09"></a>
+## D09 · Distinguish a reply from an importable line
+
+Source day (discussion, UTC) 2024-07-27 · Analysis written 2026-12-23
+
+Getting text back leaves formatting unresolved. Compare a bare label with a sentence containing that label and inspect which value reaches the header.
+

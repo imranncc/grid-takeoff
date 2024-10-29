@@ -32,6 +32,13 @@ class Examples(unittest.TestCase):
         self.assertEqual(area(b, a), 0)
         corners = [sorted(axis) for axis in zip(b, a)]
         self.assertEqual(area(*zip(*corners)), 120)
+    def test_pixels_and_reply_budget(self):
+        rows = [(dpi, tokens, round(72 / 72 * dpi) ** 2)
+                for dpi, tokens in [(72, 300), (300, 300), (300, 8000)]]
+        self.assertEqual(rows[0][2], 5184)
+        self.assertEqual(rows[1][2], 90000)
+        self.assertEqual(rows[2][2], rows[1][2])
+        self.assertNotEqual(rows[2][1], rows[1][1])
 
 class Guide(unittest.TestCase):
     def test_case_links(self):

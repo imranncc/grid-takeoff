@@ -149,3 +149,7 @@ class Workflow(unittest.TestCase):
         for rect in [(3, 4, 3, 20), (800, 900, 840, 940), (0, 1, float("nan"), 3)]:
             with self.assertRaises(ValueError):
                 t.region(self.doc[0], rect)
+
+    def test_proposals(self):
+        found = list(t.candidates(self.doc[1], "native"))
+        self.assertEqual([v.splitlines()[0] for _, v in found], ["P27", "P38"])
