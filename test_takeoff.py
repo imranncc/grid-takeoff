@@ -160,3 +160,9 @@ class Workflow(unittest.TestCase):
         self.assertEqual([(x.page, x.sheet, x.number) for x in items],
                          [(1, "GRID-1", 27), (1, "GRID-1", 38),
                           (2, "GRID-2", 27), (2, "GRID-2", 38)])
+
+    def test_no_boxes(self):
+        with t.pdf.open() as doc:
+            doc.new_page()
+            with self.assertRaisesRegex(ValueError,"No boxes"):
+                t.extract(doc,"native",{1:"A"})

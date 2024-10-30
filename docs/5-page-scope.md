@@ -56,3 +56,11 @@ Risk. Losing the order between the prompt and the image list mislabels receipts.
 Observation. Two PNG payloads decode back to the original colors in the same order.
 
 [D32](decisions.md#d32)
+
+## 106 · Check assembly with an empty selection list
+
+Risk. A zero-image prompt can still produce plausible text from a model.
+
+Observation. With no images the handler returns before encoding.
+
+[D32](decisions.md#d32)
