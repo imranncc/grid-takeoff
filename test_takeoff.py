@@ -166,3 +166,10 @@ class Workflow(unittest.TestCase):
             doc.new_page()
             with self.assertRaisesRegex(ValueError,"No boxes"):
                 t.extract(doc,"native",{1:"A"})
+
+    def test_repeated_selection(self):
+        rect = (30, 85, 270, 300)
+        items = t.extract(self.doc, selections={2: [rect, rect]})
+        self.assertEqual(len(items), 2)
+        self.assertEqual(items[0], items[1])
+        self.assertEqual(items[0].page, 2)

@@ -170,3 +170,10 @@ Source day (discussion, UTC) 2024-10-08 · Analysis written 2026-12-23
 
 Letter O and digit zero can identify different entries. Compare both spellings before normalization and flag any collapse into one key.
 
+<a id="d35"></a>
+## D35 · Inspect inaccessible image reports
+
+Source day (discussion, UTC) 2024-11-05 · Analysis written 2026-12-23
+
+More output tokens cannot make a text field into an image field. Compare the envelopes before assigning a cause to a failed read.
+
