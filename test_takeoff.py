@@ -173,3 +173,7 @@ class Workflow(unittest.TestCase):
         self.assertEqual(len(items), 2)
         self.assertEqual(items[0], items[1])
         self.assertEqual(items[0].page, 2)
+
+    def test_no_partial_results(self):
+        with self.assertRaises(ValueError):
+            t.extract(self.doc, "native", selections={1: [(30,85,270,300), (0,0,20,20)]})

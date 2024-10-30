@@ -80,3 +80,11 @@ Risk. A bad second crop can prevent sending the good first one.
 Observation. Encoding fails before any prompt is returned and both images remain staged.
 
 [D32](decisions.md#d32)
+
+## 109 · Contrast Markdown image text with typed vision parts
+
+Risk. A Markdown string and a typed image part take different routes through a caller.
+
+Observation. The multi-box variant passes its user content as a single string.
+
+[D32](decisions.md#d32) · [D35](decisions.md#d35)
