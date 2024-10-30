@@ -48,3 +48,11 @@ Risk. Prompt instructions can be mistaken for deterministic normalization.
 Observation. The reply reader retains both spellings exactly.
 
 [D09](decisions.md#d09) · [D13](decisions.md#d13) · [D23](decisions.md#d23)
+
+## 105 · Verify selection order in a multi-box example
+
+Risk. Losing the order between the prompt and the image list mislabels receipts.
+
+Observation. Two PNG payloads decode back to the original colors in the same order.
+
+[D32](decisions.md#d32)

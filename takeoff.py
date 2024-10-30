@@ -130,3 +130,37 @@ def candidates(page, mode):
     for box in boxes:
         inset = tuple(pdf.Rect(box) + (3, 3, -3, -3))
         yield inset, read_box(page, inset, mode)
+
+
+def identify(page, mode):
+    text = page.get_text()
+    if mode == "ocr" or (mode == "auto" and not text.strip()):
+        text = ocr(raster(page, page.rect, 144), 11)
+    return drawing(text)
+
+
+def extract(doc, mode="auto", ids=None, selections=None):
+    ids = ids or {}
+    selections = selections or {}
+    if not len(doc) or any(p < 1 or p > len(doc) for p in [*ids, *selections]):
+        raise ValueError("Check the one-based page numbers")
+    output = []
+    for number, page in enumerate(doc, 1):
+        if selections and number not in selections:
+            continue
+        sheet = ids.get(number) or identify(page, mode)
+        if not sheet:
+            raise ValueError(f"Page {number} needs --id {number}=SHEET or manual review")
+        start = len(output)
+        if selections:
+            texts = (read_box(page, box, mode) for box in selections[number])
+        else:
+            texts = (value for _, value in candidates(page, mode))
+        for text in texts:
+            try:
+                output.append(parse(sheet, number, text))
+            except ValueError as exc:
+                raise ValueError(f"Review page {number} or select boxes manually. {exc}") from exc
+        if len(output) == start:
+            raise ValueError(f"No boxes on page {number}. Use manual selection")
+    return output
