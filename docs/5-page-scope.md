@@ -88,3 +88,11 @@ Risk. A Markdown string and a typed image part take different routes through a c
 Observation. The multi-box variant passes its user content as a single string.
 
 [D32](decisions.md#d32) · [D35](decisions.md#d35)
+
+## 110 · Compare batch Save As with append-only drawing receipts
+
+Risk. The multi-box save path can replace an existing text file.
+
+Observation. A supplied path contains only the latest response after two saves.
+
+[D32](decisions.md#d32)
