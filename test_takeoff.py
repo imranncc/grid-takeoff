@@ -153,3 +153,10 @@ class Workflow(unittest.TestCase):
     def test_proposals(self):
         found = list(t.candidates(self.doc[1], "native"))
         self.assertEqual([v.splitlines()[0] for _, v in found], ["P27", "P38"])
+
+    def test_scan_matches_searchable(self):
+        items = t.extract(self.doc)
+        self.assertEqual(t.extract(self.scan), items)
+        self.assertEqual([(x.page, x.sheet, x.number) for x in items],
+                         [(1, "GRID-1", 27), (1, "GRID-1", 38),
+                          (2, "GRID-2", 27), (2, "GRID-2", 38)])
