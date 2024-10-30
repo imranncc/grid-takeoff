@@ -96,3 +96,11 @@ Risk. The multi-box save path can replace an existing text file.
 Observation. A supplied path contains only the latest response after two saves.
 
 [D32](decisions.md#d32)
+
+## 111 · Inspect the output after Save As cancellation
+
+Risk. A canceled batch result should not fall back to an unrelated drawing file.
+
+Observation. The handler writes nothing and reports no success.
+
+[D32](decisions.md#d32)
