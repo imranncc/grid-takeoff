@@ -64,3 +64,11 @@ Risk. A zero-image prompt can still produce plausible text from a model.
 Observation. With no images the handler returns before encoding.
 
 [D32](decisions.md#d32)
+
+## 107 · Compare repeated crops with the declared box count
+
+Risk. Two identical selections must remain distinguishable by their positions.
+
+Observation. The prompt contains two numbered image markers and two inline PNGs.
+
+[D32](decisions.md#d32) · [D35](decisions.md#d35)
