@@ -72,3 +72,11 @@ Risk. Two identical selections must remain distinguishable by their positions.
 Observation. The prompt contains two numbered image markers and two inline PNGs.
 
 [D32](decisions.md#d32) · [D35](decisions.md#d35)
+
+## 108 · Follow a zero-size crop into multi-image submission
+
+Risk. A bad second crop can prevent sending the good first one.
+
+Observation. Encoding fails before any prompt is returned and both images remain staged.
+
+[D32](decisions.md#d32)
