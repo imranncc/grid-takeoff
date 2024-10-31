@@ -191,3 +191,10 @@ Source day (discussion, UTC) 2024-11-05 · Analysis written 2026-12-23
 
 A hosted reference adds a retrieval dependency. An inline payload avoids it but still needs a field the reader recognizes as an image.
 
+<a id="d36"></a>
+## D36 · Check page resolution and interruption
+
+Source day (discussion, UTC) 2024-11-05 · Analysis written 2026-12-23
+
+A higher rendering resolution changes pixel count. Use a square of known size, then interrupt the middle page to identify which pages still have receipts.
+
