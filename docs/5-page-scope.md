@@ -112,3 +112,11 @@ Risk. The desktop selection path always uses the first page.
 Observation. The full-page conversion returns two bitmaps with different orientations.
 
 [D33](decisions.md#d33) · [D34](decisions.md#d34)
+
+## 113 · Compare the 300 DPI experiment with default rasterization
+
+Risk. A larger page image increases input size before any recognition.
+
+Observation. The same 72 point square grows from 40,000 to 90,000 pixels.
+
+[D33](decisions.md#d33) · [D36](decisions.md#d36)
