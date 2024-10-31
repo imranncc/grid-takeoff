@@ -177,3 +177,6 @@ class Workflow(unittest.TestCase):
     def test_no_partial_results(self):
         with self.assertRaises(ValueError):
             t.extract(self.doc, "native", selections={1: [(30,85,270,300), (0,0,20,20)]})
+
+    def test_manual_identity_precedence(self):
+        self.assertEqual(t.extract(self.doc,ids={1:"B7"})[0].sheet,"B7")

@@ -177,3 +177,17 @@ Source day (discussion, UTC) 2024-11-05 · Analysis written 2026-12-23
 
 More output tokens cannot make a text field into an image field. Compare the envelopes before assigning a cause to a failed read.
 
+<a id="d33"></a>
+## D33 · Isolate image size
+
+Source day (discussion, UTC) 2024-10-31 · Analysis written 2026-12-23
+
+A larger page can carry smaller labels at a higher pixel cost. Hold the reply constant while comparing decoded dimensions and encoded size.
+
+<a id="d34"></a>
+## D34 · Compare image delivery paths
+
+Source day (discussion, UTC) 2024-11-05 · Analysis written 2026-12-23
+
+A hosted reference adds a retrieval dependency. An inline payload avoids it but still needs a field the reader recognizes as an image.
+
