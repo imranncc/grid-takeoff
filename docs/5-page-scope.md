@@ -128,3 +128,11 @@ Risk. A label indicating PNG can hide a JPEG conversion.
 Observation. The MIME prefix and decoded format both identify JPEG.
 
 [D33](decisions.md#d33) · [D36](decisions.md#d36)
+
+## 115 · Check sample fidelity in a PNG round trip
+
+Risk. A page recoded as JPEG would change small colored strokes.
+
+Observation. The PNG URI preserves the source page samples, including the neighboring label.
+
+[D33](decisions.md#d33) · [D36](decisions.md#d36)
