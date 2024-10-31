@@ -120,3 +120,11 @@ Risk. A larger page image increases input size before any recognition.
 Observation. The same 72 point square grows from 40,000 to 90,000 pixels.
 
 [D33](decisions.md#d33) · [D36](decisions.md#d36)
+
+## 114 · Identify JPEG encoding in an inline image
+
+Risk. A label indicating PNG can hide a JPEG conversion.
+
+Observation. The MIME prefix and decoded format both identify JPEG.
+
+[D33](decisions.md#d33) · [D36](decisions.md#d36)
