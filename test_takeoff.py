@@ -180,3 +180,7 @@ class Workflow(unittest.TestCase):
 
     def test_manual_identity_precedence(self):
         self.assertEqual(t.extract(self.doc,ids={1:"B7"})[0].sheet,"B7")
+
+    def test_avoid_native_ocr(self):
+        with patch.object(t,"ocr",side_effect=AssertionError):
+            self.assertEqual(len(t.extract(self.doc)),4)
