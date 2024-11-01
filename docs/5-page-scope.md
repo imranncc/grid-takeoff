@@ -136,3 +136,11 @@ Risk. A page recoded as JPEG would change small colored strokes.
 Observation. The PNG URI preserves the source page samples, including the neighboring label.
 
 [D33](decisions.md#d33) · [D36](decisions.md#d36)
+
+## 116 · Compare thin colored strokes after JPEG and PNG conversion
+
+Risk. A format change may disturb fine edges even when the image dimensions agree.
+
+Observation. The alternating red and blue marks change only on the JPEG path.
+
+[D33](decisions.md#d33) · [D36](decisions.md#d36)
