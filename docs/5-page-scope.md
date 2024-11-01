@@ -144,3 +144,11 @@ Risk. A format change may disturb fine edges even when the image dimensions agre
 Observation. The alternating red and blue marks change only on the JPEG path.
 
 [D33](decisions.md#d33) · [D36](decisions.md#d36)
+
+## 117 · Check transparency support before encoding a full page
+
+Risk. JPEG conversion can fail on a transparent raster before the request is assembled.
+
+Observation. The PNG round trip retains alpha and the JPEG routine raises OSError.
+
+[D33](decisions.md#d33) · [D36](decisions.md#d36)
