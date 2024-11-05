@@ -164,3 +164,65 @@ def extract(doc, mode="auto", ids=None, selections=None):
         if len(output) == start:
             raise ValueError(f"No boxes on page {number}. Use manual selection")
     return output
+from collections import Counter
+
+from openpyxl import Workbook, load_workbook
+
+
+def literal(cell, value):
+    cell.value = value
+    if isinstance(value, str):
+        cell.data_type = "s"
+
+
+def register(items, path, master=None):
+    if not items or path.exists():
+        raise ValueError("Use a new destination and at least one selection")
+    book = load_workbook(master) if master else Workbook()
+    sheet = book.worksheets[0]
+    if not master:
+        sheet.title = "Takeoff"
+        sheet["B3"], sheet["B5"], sheet["B6"] = "Drawing", "Pole", "Number"
+        sheet.column_dimensions["B"].width = 32
+        sheet.freeze_panes = "E8"
+        for row, part in enumerate(sorted({p for item in items for p in item.parts}), 8):
+            literal(sheet.cell(row, 2), part)
+    lookup = {}
+    for row in range(8, sheet.max_row + 1):
+        raw = sheet.cell(row, 2).value
+        if raw is None or not str(raw).strip():
+            continue
+        key = str(raw).strip()
+        if key in lookup:
+            raise ValueError(f"Duplicate master entry at row {row}")
+        lookup[key] = row
+    if max(lookup.values(), default=7) >= 297:
+        raise ValueError("Master overlaps the review area beginning at row 297")
+    column = 5
+    for item in items:
+        while column <= 16384 and sheet.cell(5, column).value is not None:
+            column += 1
+        if column > 16384:
+            raise ValueError("No free Excel column")
+        for row, value in [(3, item.sheet), (5, item.header), (6, item.number)]:
+            cell = sheet.cell(row, column)
+            if cell.value is not None and (row != 3 or cell.value != value):
+                raise ValueError("Conflicting values under a free header")
+            literal(cell, value)
+        review = 297
+        for part, count in Counter(item.parts).items():
+            if part in lookup:
+                cell = sheet.cell(lookup[part], column)
+                current = cell.value if cell.value is not None else 0
+                if not re.fullmatch("[0-9]+", str(current)):
+                    raise ValueError(f"Invalid count at {cell.coordinate}")
+                cell.value = int(current) + count
+            else:
+                for _ in range(count):
+                    while sheet.cell(review, column).value is not None:
+                        review += 1
+                    literal(sheet.cell(review, column), part)
+                    review += 1
+        column += 1
+    book.save(path)
+    book.close()
