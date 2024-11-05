@@ -184,3 +184,7 @@ class Workflow(unittest.TestCase):
     def test_avoid_native_ocr(self):
         with patch.object(t,"ocr",side_effect=AssertionError):
             self.assertEqual(len(t.extract(self.doc)),4)
+
+    def test_page_range(self):
+        with self.assertRaises(ValueError):
+            t.extract(self.doc, ids={3: "A"})
