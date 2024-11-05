@@ -176,3 +176,11 @@ Risk. Raising the response cap does not change how page pixels reach the caller.
 Observation. The standalone path retains the same user string at an 8000-token output cap.
 
 [D33](decisions.md#d33) · [D35](decisions.md#d35)
+
+## 121 · Check page-by-page submission and output routing
+
+Risk. A console result can be mistaken for a persisted receipt.
+
+Observation. The local mock sees both pages in order. The handler returns no file or aggregate result.
+
+[D35](decisions.md#d35) · [D36](decisions.md#d36)
