@@ -24,3 +24,11 @@ Risk. The first free cell can precede an existing later note.
 Observation. E298 is filled between two existing entries without replacing either.
 
 [D25](decisions.md#d25) · [D26](decisions.md#d26)
+
+## 126 · Compare repeated units under the counting rule
+
+Risk. A Boolean marker hides the second occurrence.
+
+Observation. The later method reopens with a numeric count of two.
+
+[D26](decisions.md#d26) · [D27](decisions.md#d27) · [D38](decisions.md#d38)
