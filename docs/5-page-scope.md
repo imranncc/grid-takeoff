@@ -160,3 +160,11 @@ Risk. A reference requires a separate image retrieval step.
 Observation. The mock receives a reference object and a 300-token output cap without uploading anything.
 
 [D34](decisions.md#d34) · [D35](decisions.md#d35)
+
+## 119 · Compare the inline page variant with a hosted reference
+
+Risk. An inline URI can be passed as text even when it contains encoded image bytes.
+
+Observation. The second variant places the string directly in the user message and keeps the 300-token cap.
+
+[D34](decisions.md#d34) · [D35](decisions.md#d35)
