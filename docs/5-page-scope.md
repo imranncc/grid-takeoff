@@ -168,3 +168,11 @@ Risk. An inline URI can be passed as text even when it contains encoded image by
 Observation. The second variant places the string directly in the user message and keeps the 300-token cap.
 
 [D34](decisions.md#d34) · [D35](decisions.md#d35)
+
+## 120 · Separate response length from page input size
+
+Risk. Raising the response cap does not change how page pixels reach the caller.
+
+Observation. The standalone path retains the same user string at an 8000-token output cap.
+
+[D33](decisions.md#d33) · [D35](decisions.md#d35)
