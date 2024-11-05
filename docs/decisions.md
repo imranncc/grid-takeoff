@@ -219,3 +219,10 @@ Source day (discussion, UTC) 2024-11-20 · Analysis written 2026-12-23
 
 Repeated components matter for estimating. Compare two occurrences on one drawing with one occurrence on each of two drawings.
 
+<a id="d27"></a>
+## D27 · Check accumulation against existing values
+
+Source day (discussion, UTC) 2024-10-17 · Analysis written 2026-12-23
+
+An increment preserves earlier quantities but assumes a numeric starting value. Compare a blank, numeric text and an invalid prior cell.
+
