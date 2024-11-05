@@ -184,3 +184,11 @@ Risk. A console result can be mistaken for a persisted receipt.
 Observation. The local mock sees both pages in order. The handler returns no file or aggregate result.
 
 [D35](decisions.md#d35) · [D36](decisions.md#d36)
+
+## 122 · Locate the stop point when a middle page fails
+
+Risk. A page loop can drop every result after a failed request.
+
+Observation. A second-page exception stops the loop before the third image is processed.
+
+[D35](decisions.md#d35) · [D36](decisions.md#d36)
