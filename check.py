@@ -39,6 +39,14 @@ class Examples(unittest.TestCase):
         self.assertEqual(rows[1][2], 90000)
         self.assertEqual(rows[2][2], rows[1][2])
         self.assertNotEqual(rows[2][1], rows[1][1])
+    def test_occupancy_and_count(self):
+        from collections import Counter
+        cells = {"E3": "A", "E8": 2}
+        next_cell = {r: next(c for c in "EF" if c + r not in cells) for r in "35"}
+        self.assertEqual(next_cell, {"3": "F", "5": "E"})
+        lines = ["clamp", "clamp", "sleeve"]
+        self.assertEqual(cells["E8"] + Counter(lines)["clamp"], 4)
+        self.assertNotEqual(cells["E8"] + int("clamp" in lines), 4)
 
 class Guide(unittest.TestCase):
     def test_case_links(self):

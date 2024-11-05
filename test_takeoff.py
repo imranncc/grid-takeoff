@@ -188,3 +188,22 @@ class Workflow(unittest.TestCase):
     def test_page_range(self):
         with self.assertRaises(ValueError):
             t.extract(self.doc, ids={3: "A"})
+
+    def saved(self, cells, items=None):
+        master = self.path / "master.xlsx"
+        book = t.Workbook()
+        for name, value in cells.items():
+            book.active[name] = value
+        book.save(master)
+        old = master.read_bytes()
+        out = self.path / "out.xlsx"
+        t.register(items or [self.item()], out, master)
+        self.assertEqual(master.read_bytes(), old)
+        saved = t.load_workbook(out)
+        self.addCleanup(saved.close)
+        return saved.active
+
+    def test_count(self):
+        ws = self.saved({"B8": "CLAMP"})
+        self.assertEqual([ws[c].value for c in ("E3","E5","E6","E8","E297")],
+                         ["A1", "P007", 7, 2, "FUSE"])

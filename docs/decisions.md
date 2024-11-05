@@ -198,3 +198,24 @@ Source day (discussion, UTC) 2024-11-05 · Analysis written 2026-12-23
 
 A higher rendering resolution changes pixel count. Use a square of known size, then interrupt the middle page to identify which pages still have receipts.
 
+<a id="d25"></a>
+## D25 · Distinguish a flag from a count
+
+Source day (discussion, UTC) 2024-10-08 · Analysis written 2026-12-23
+
+A presence mark answers whether a part occurs. Supply the same part twice to see whether the stored value also answers how many.
+
+<a id="d26"></a>
+## D26 · Verify the worksheet boundary
+
+Source day (document, UTC) 2024-10-17 · Analysis written 2026-12-23
+
+Find the first open header from column E in row 5. Inspect the numeric field below it, matched rows from 8 and the example review area from 297. Change the list length to challenge a fixed boundary.
+
+<a id="d38"></a>
+## D38 · Measure quantities within a drawing
+
+Source day (discussion, UTC) 2024-11-20 · Analysis written 2026-12-23
+
+Repeated components matter for estimating. Compare two occurrences on one drawing with one occurrence on each of two drawings.
+
