@@ -207,3 +207,7 @@ class Workflow(unittest.TestCase):
         ws = self.saved({"B8": "CLAMP"})
         self.assertEqual([ws[c].value for c in ("E3","E5","E6","E8","E297")],
                          ["A1", "P007", 7, 2, "FUSE"])
+
+    def test_occupied_review(self):
+        ws = self.saved({"B8": "CLAMP", "E297": "kept"})
+        self.assertEqual(ws["E298"].value, "FUSE")

@@ -16,3 +16,11 @@ Risk. A short master makes a fixed start visibly different from a dynamic offset
 Observation. The old writer skips E11 and places the first unknown at E297.
 
 [D25](decisions.md#d25) · [D26](decisions.md#d26)
+
+## 125 · Check how an occupied rejection block is extended
+
+Risk. The first free cell can precede an existing later note.
+
+Observation. E298 is filled between two existing entries without replacing either.
+
+[D25](decisions.md#d25) · [D26](decisions.md#d26)
