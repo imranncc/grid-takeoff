@@ -152,3 +152,11 @@ Risk. JPEG conversion can fail on a transparent raster before the request is ass
 Observation. The PNG round trip retains alpha and the JPEG routine raises OSError.
 
 [D33](decisions.md#d33) · [D36](decisions.md#d36)
+
+## 118 · Inspect the hosted-image prototype at the client boundary
+
+Risk. A reference requires a separate image retrieval step.
+
+Observation. The mock receives a reference object and a 300-token output cap without uploading anything.
+
+[D34](decisions.md#d34) · [D35](decisions.md#d35)
