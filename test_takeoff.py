@@ -211,3 +211,6 @@ class Workflow(unittest.TestCase):
     def test_occupied_review(self):
         ws = self.saved({"B8": "CLAMP", "E297": "kept"})
         self.assertEqual(ws["E298"].value, "FUSE")
+
+    def test_increment(self):
+        self.assertEqual(self.saved({"B8": "CLAMP", "E8": "3"})["E8"].value, 5)
