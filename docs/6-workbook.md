@@ -32,3 +32,11 @@ Risk. A Boolean marker hides the second occurrence.
 Observation. The later method reopens with a numeric count of two.
 
 [D26](decisions.md#d26) · [D27](decisions.md#d27) · [D38](decisions.md#d38)
+
+## 127 · Check the early counter on a numeric text cell
+
+Risk. Adding an integer to an existing text value can stop an entire batch.
+
+Observation. The early increment raises TypeError when the existing count is a string.
+
+[D27](decisions.md#d27)
