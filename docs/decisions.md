@@ -226,3 +226,10 @@ Source day (discussion, UTC) 2024-10-17 · Analysis written 2026-12-23
 
 An increment preserves earlier quantities but assumes a numeric starting value. Compare a blank, numeric text and an invalid prior cell.
 
+<a id="d29"></a>
+## D29 · Vary the master length
+
+Source day (discussion, UTC) 2024-10-17 · Analysis written 2026-12-23
+
+A fixed review block is easy to locate. A growing list can reach that block. Compare a short list and a list extending through the first review row.
+

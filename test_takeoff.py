@@ -214,3 +214,6 @@ class Workflow(unittest.TestCase):
 
     def test_increment(self):
         self.assertEqual(self.saved({"B8": "CLAMP", "E8": "3"})["E8"].value, 5)
+
+    def test_gap_in_list(self):
+        self.assertEqual(self.saved({"B8":"FUSE","B10":"CLAMP"})["E10"].value,2)
