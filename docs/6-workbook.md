@@ -40,3 +40,11 @@ Risk. Adding an integer to an existing text value can stop an entire batch.
 Observation. The early increment raises TypeError when the existing count is a string.
 
 [D27](decisions.md#d27)
+
+## 128 · Trace lookup boundaries in a contiguous list
+
+Risk. Scanning the full column can mistake a note below the master for an active unit.
+
+Observation. An item after the gap is skipped and the last master row is ten.
+
+[D29](decisions.md#d29)
