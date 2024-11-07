@@ -233,3 +233,10 @@ Source day (discussion, UTC) 2024-10-17 · Analysis written 2026-12-23
 
 A fixed review block is easy to locate. A growing list can reach that block. Compare a short list and a list extending through the first review row.
 
+<a id="d37"></a>
+## D37 · Cross the single-letter boundary
+
+Source day (discussion, UTC) 2024-11-08 · Analysis written 2026-12-23
+
+A search ending at Z appears adequate on a small example. Fill through Z and check both selection and persistence at AA before testing the final column.
+

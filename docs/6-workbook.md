@@ -48,3 +48,11 @@ Risk. Scanning the full column can mistake a note below the master for an active
 Observation. An item after the gap is skipped and the last master row is ten.
 
 [D29](decisions.md#d29)
+
+## 129 · Explain how the first search exhausts columns at Z
+
+Risk. A hardcoded alphabet boundary leaves AA unused.
+
+Observation. The early finder returns no column despite AA5 being blank.
+
+[D37](decisions.md#d37)
