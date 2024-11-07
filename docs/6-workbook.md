@@ -56,3 +56,11 @@ Risk. A hardcoded alphabet boundary leaves AA unused.
 Observation. The early finder returns no column despite AA5 being blank.
 
 [D37](decisions.md#d37)
+
+## 130 · Compare the expanded column search with the Z limit
+
+Risk. The search must advance beyond column 26 for a later batch.
+
+Observation. With E through Z occupied the revised finder returns 27.
+
+[D37](decisions.md#d37)
