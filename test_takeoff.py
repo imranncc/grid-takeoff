@@ -217,3 +217,7 @@ class Workflow(unittest.TestCase):
 
     def test_gap_in_list(self):
         self.assertEqual(self.saved({"B8":"FUSE","B10":"CLAMP"})["E10"].value,2)
+
+    def test_beyond_z(self):
+        ws = self.saved({**{chr(i)+"5": "busy" for i in range(69,91)}, "B8":"CLAMP"})
+        self.assertEqual(ws["AA8"].value, 2)
