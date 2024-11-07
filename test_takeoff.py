@@ -221,3 +221,8 @@ class Workflow(unittest.TestCase):
     def test_beyond_z(self):
         ws = self.saved({**{chr(i)+"5": "busy" for i in range(69,91)}, "B8":"CLAMP"})
         self.assertEqual(ws["AA8"].value, 2)
+
+    def test_full_register(self):
+        from openpyxl.utils import get_column_letter
+        with self.assertRaisesRegex(ValueError,"free Excel"):
+            self.saved({get_column_letter(i)+"5":"busy" for i in range(5,16385)})

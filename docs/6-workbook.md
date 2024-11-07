@@ -64,3 +64,11 @@ Risk. The search must advance beyond column 26 for a later batch.
 Observation. With E through Z occupied the revised finder returns 27.
 
 [D37](decisions.md#d37)
+
+## 131 · Check the final Excel column and exhaustion signal
+
+Risk. A loop can exclude XFD or run past the worksheet limit.
+
+Observation. The last slot returns 16384. Occupying it reports exhaustion exactly once.
+
+[D37](decisions.md#d37)
