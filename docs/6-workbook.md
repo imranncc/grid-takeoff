@@ -136,3 +136,11 @@ Risk. Row three and row five carry different information.
 Observation. An occupied E5 routes the new drawing identifier to F3.
 
 [D22](decisions.md#d22) · [D26](decisions.md#d26) · [D39](decisions.md#d39) · [D40](decisions.md#d40) · [D50](decisions.md#d50)
+
+## 140 · Expose two drawing writes before the first selection
+
+Risk. A drawing number alone does not occupy a header column.
+
+Observation. The second number replaces E3 and F3 stays empty.
+
+[D22](decisions.md#d22) · [D26](decisions.md#d26) · [D39](decisions.md#d39) · [D40](decisions.md#d40) · [D50](decisions.md#d50)
