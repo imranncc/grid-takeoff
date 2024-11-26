@@ -247,3 +247,7 @@ class Workflow(unittest.TestCase):
         out=self.path/"saved.xlsx"
         t.register([self.item()],out,master)
         self.assertEqual(t.load_workbook(out).worksheets[0]["E8"].value,2)
+
+    def test_blank_slot(self):
+        ws = self.saved({"E5": 0, "G5": "busy"})
+        self.assertEqual(ws["F5"].value, "P007")

@@ -254,3 +254,17 @@ Source day (discussion, UTC) 2024-10-17 · Analysis written 2026-12-23
 
 A cached master avoids repeated reads. Edit one fictional entry between submissions and check whether a reload changes the lookup result.
 
+<a id="d22"></a>
+## D22 · Keep the numeric field distinct
+
+Source day (discussion, UTC) 2024-10-08 · Analysis written 2026-12-23
+
+A display label and a number support different operations. Reopen the sample and check the numeric cell type before relying on sorting.
+
+<a id="d39"></a>
+## D39 · Test the second drawing
+
+Source day (discussion, UTC) 2024-11-20 · Analysis written 2026-12-23
+
+An identifier can be present before the header reserves a column. Open two drawings with and without an intervening selection and compare the destinations.
+
