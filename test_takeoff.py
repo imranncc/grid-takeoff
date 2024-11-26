@@ -230,3 +230,7 @@ class Workflow(unittest.TestCase):
     def test_conflicting_identity(self):
         with self.assertRaisesRegex(ValueError, "Conflicting"):
             self.saved({"E3":"different"})
+
+    def test_ambiguous_keys(self):
+        with self.assertRaisesRegex(ValueError, "Duplicate"):
+            self.saved({"B9":" CLAMP", "B10":"CLAMP"})
