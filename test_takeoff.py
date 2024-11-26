@@ -251,3 +251,8 @@ class Workflow(unittest.TestCase):
     def test_blank_slot(self):
         ws = self.saved({"E5": 0, "G5": "busy"})
         self.assertEqual(ws["F5"].value, "P007")
+
+    def test_two_drawings(self):
+        ws = self.saved({"B8": "CLAMP"}, t.extract(self.doc))
+        self.assertEqual([ws[c+"8"].value for c in "EFGH"], [2,1,2,1])
+        self.assertEqual([ws[c+"3"].value for c in "EG"], ["GRID-1","GRID-2"])
