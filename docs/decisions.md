@@ -240,3 +240,10 @@ Source day (discussion, UTC) 2024-11-08 · Analysis written 2026-12-23
 
 A search ending at Z appears adequate on a small example. Fill through Z and check both selection and persistence at AA before testing the final column.
 
+<a id="d40"></a>
+## D40 · Choose an occupancy signal
+
+Source day (discussion, UTC) 2024-11-26 · Analysis written 2026-12-23
+
+Identity and header rows can disagree. Fill only the identity cell and compare the next destination under each rule before diagnosing a lost drawing.
+

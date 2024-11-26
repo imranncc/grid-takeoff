@@ -226,3 +226,7 @@ class Workflow(unittest.TestCase):
         from openpyxl.utils import get_column_letter
         with self.assertRaisesRegex(ValueError,"free Excel"):
             self.saved({get_column_letter(i)+"5":"busy" for i in range(5,16385)})
+
+    def test_conflicting_identity(self):
+        with self.assertRaisesRegex(ValueError, "Conflicting"):
+            self.saved({"E3":"different"})

@@ -72,3 +72,11 @@ Risk. A loop can exclude XFD or run past the worksheet limit.
 Observation. The last slot returns 16384. Occupying it reports exhaustion exactly once.
 
 [D37](decisions.md#d37)
+
+## 132 · Compare row three and row five as occupancy signals
+
+Risk. An identifier written before a header reserves a different slot under the two policies.
+
+Observation. The row-three search selects F while the explicit header search still selects E.
+
+[D40](decisions.md#d40)
