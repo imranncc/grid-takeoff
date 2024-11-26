@@ -160,3 +160,11 @@ Risk. A prompt-compatible ID can still fail the register pattern.
 Observation. E8 holds two. The numeric ID is rejected at E13 even though B10 contains it.
 
 [D22](decisions.md#d22) · [D24](decisions.md#d24) · [D26](decisions.md#d26) · [D28](decisions.md#d28) · [D38](decisions.md#d38) · [D39](decisions.md#d39) · [D50](decisions.md#d50)
+
+## 143 · Compare saved cells across two drawing submissions
+
+Risk. Starting a second drawing can mix counts across columns.
+
+Observation. Independent drawing IDs and counts persist in E and F.
+
+[D22](decisions.md#d22) · [D26](decisions.md#d26) · [D28](decisions.md#d28) · [D39](decisions.md#d39) · [D50](decisions.md#d50)
