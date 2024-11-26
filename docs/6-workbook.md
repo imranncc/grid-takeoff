@@ -120,3 +120,11 @@ Risk. Opening the first sheet unconditionally would read the wrong register.
 Observation. The saved active sheet supplies a different first unit.
 
 [D29](decisions.md#d29) · [D31](decisions.md#d31)
+
+## 138 · Distinguish refreshed data from unsaved cell edits
+
+Risk. Reloading can discard a pending manual correction.
+
+Observation. Changing B8 in memory without saving leaves the disk value after refresh.
+
+[D29](decisions.md#d29) · [D31](decisions.md#d31)
