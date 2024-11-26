@@ -247,3 +247,10 @@ Source day (discussion, UTC) 2024-11-26 · Analysis written 2026-12-23
 
 Identity and header rows can disagree. Fill only the identity cell and compare the next destination under each rule before diagnosing a lost drawing.
 
+<a id="d31"></a>
+## D31 · Distinguish refresh from reuse
+
+Source day (discussion, UTC) 2024-10-17 · Analysis written 2026-12-23
+
+A cached master avoids repeated reads. Edit one fictional entry between submissions and check whether a reload changes the lookup result.
+

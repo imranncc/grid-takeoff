@@ -80,3 +80,11 @@ Risk. An identifier written before a header reserves a different slot under the 
 Observation. The row-three search selects F while the explicit header search still selects E.
 
 [D40](decisions.md#d40)
+
+## 133 · Check whether a refreshed index sees saved edits
+
+Risk. A stale in-memory workbook can hide a recent operator edit.
+
+Observation. The old unit disappears and the replacement resolves to row eight after refresh.
+
+[D29](decisions.md#d29) · [D31](decisions.md#d31)
