@@ -88,3 +88,11 @@ Risk. A stale in-memory workbook can hide a recent operator edit.
 Observation. The old unit disappears and the replacement resolves to row eight after refresh.
 
 [D29](decisions.md#d29) · [D31](decisions.md#d31)
+
+## 134 · Find the winning row when a unit appears twice
+
+Risk. A dictionary cannot retain two rows for one identifier.
+
+Observation. The last occurrence takes precedence after whitespace trimming.
+
+[D29](decisions.md#d29) · [D31](decisions.md#d31)
