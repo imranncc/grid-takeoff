@@ -96,3 +96,11 @@ Risk. A dictionary cannot retain two rows for one identifier.
 Observation. The last occurrence takes precedence after whitespace trimming.
 
 [D29](decisions.md#d29) · [D31](decisions.md#d31)
+
+## 135 · Check saved whitespace inside the master list
+
+Risk. Whitespace differs from a missing cell before trimming.
+
+Observation. A space-only entry becomes an empty key and does not stop the following row.
+
+[D29](decisions.md#d29) · [D31](decisions.md#d31)

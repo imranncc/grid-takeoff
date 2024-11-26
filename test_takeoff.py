@@ -234,3 +234,6 @@ class Workflow(unittest.TestCase):
     def test_ambiguous_keys(self):
         with self.assertRaisesRegex(ValueError, "Duplicate"):
             self.saved({"B9":" CLAMP", "B10":"CLAMP"})
+
+    def test_trim_master(self):
+        self.assertEqual(self.saved({"B8":" CLAMP "})["E8"].value,2)
