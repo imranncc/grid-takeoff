@@ -128,3 +128,11 @@ Risk. Reloading can discard a pending manual correction.
 Observation. Changing B8 in memory without saving leaves the disk value after refresh.
 
 [D29](decisions.md#d29) · [D31](decisions.md#d31)
+
+## 139 · Map drawing identity to the next open header
+
+Risk. Row three and row five carry different information.
+
+Observation. An occupied E5 routes the new drawing identifier to F3.
+
+[D22](decisions.md#d22) · [D26](decisions.md#d26) · [D39](decisions.md#d39) · [D40](decisions.md#d40) · [D50](decisions.md#d50)
