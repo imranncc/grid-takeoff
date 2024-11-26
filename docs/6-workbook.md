@@ -104,3 +104,11 @@ Risk. Whitespace differs from a missing cell before trimming.
 Observation. A space-only entry becomes an empty key and does not stop the following row.
 
 [D29](decisions.md#d29) · [D31](decisions.md#d31)
+
+## 136 · Track the previous master after a failed reload
+
+Risk. A failed open can leave a usable but outdated index in memory.
+
+Observation. An error is reported and the old worksheet is still attached.
+
+[D29](decisions.md#d29) · [D31](decisions.md#d31)
