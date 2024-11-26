@@ -268,3 +268,17 @@ Source day (discussion, UTC) 2024-11-20
 
 An identifier can be present before the header reserves a column. Open two drawings with and without an intervening selection and compare the destinations.
 
+<a id="d24"></a>
+## D24 · Trace the lookup after transcription
+
+Source day (discussion, UTC) 2024-10-08
+
+A legible reply can still miss a master entry. Hold the reply fixed and change one lookup character to isolate matching from recognition.
+
+<a id="d28"></a>
+## D28 · Require a reopened file
+
+Source day (discussion, UTC) 2024-10-17
+
+A visible result can coexist with an unchanged file. Close the writer, reopen the chosen destination and inspect the affected cell before accepting the update.
+
