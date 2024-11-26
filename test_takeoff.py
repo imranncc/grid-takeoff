@@ -237,3 +237,13 @@ class Workflow(unittest.TestCase):
 
     def test_trim_master(self):
         self.assertEqual(self.saved({"B8":" CLAMP "})["E8"].value,2)
+
+    def test_first_sheet(self):
+        master = self.path/"two.xlsx"
+        book = t.Workbook()
+        book.active["B8"]="CLAMP"
+        book.active=book.create_sheet("Other")
+        book.save(master)
+        out=self.path/"saved.xlsx"
+        t.register([self.item()],out,master)
+        self.assertEqual(t.load_workbook(out).worksheets[0]["E8"].value,2)

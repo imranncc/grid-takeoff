@@ -112,3 +112,11 @@ Risk. A failed open can leave a usable but outdated index in memory.
 Observation. An error is reported and the old worksheet is still attached.
 
 [D29](decisions.md#d29) · [D31](decisions.md#d31)
+
+## 137 · Locate the master when another worksheet is active
+
+Risk. Opening the first sheet unconditionally would read the wrong register.
+
+Observation. The saved active sheet supplies a different first unit.
+
+[D29](decisions.md#d29) · [D31](decisions.md#d31)
