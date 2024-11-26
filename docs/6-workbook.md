@@ -168,3 +168,11 @@ Risk. Starting a second drawing can mix counts across columns.
 Observation. Independent drawing IDs and counts persist in E and F.
 
 [D22](decisions.md#d22) · [D26](decisions.md#d26) · [D28](decisions.md#d28) · [D39](decisions.md#d39) · [D50](decisions.md#d50)
+
+## 144 · Check leading zeros on the first pole number
+
+Risk. Extracting every digit or converting to an integer loses the original notation.
+
+Observation. The complete header survives while row six contains only the first digit sequence as text.
+
+[D22](decisions.md#d22) · [D26](decisions.md#d26)

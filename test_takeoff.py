@@ -256,3 +256,7 @@ class Workflow(unittest.TestCase):
         ws = self.saved({"B8": "CLAMP"}, t.extract(self.doc))
         self.assertEqual([ws[c+"8"].value for c in "EFGH"], [2,1,2,1])
         self.assertEqual([ws[c+"3"].value for c in "EG"], ["GRID-1","GRID-2"])
+
+    def test_leading_zeros(self):
+        ws = self.saved({}, [self.item("P0001\nCLAMP")])
+        self.assertEqual((ws["E5"].value,ws["E6"].value),("P0001",1))
