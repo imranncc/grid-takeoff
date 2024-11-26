@@ -144,3 +144,11 @@ Risk. A drawing number alone does not occupy a header column.
 Observation. The second number replaces E3 and F3 stays empty.
 
 [D22](decisions.md#d22) · [D26](decisions.md#d26) · [D39](decisions.md#d39) · [D40](decisions.md#d40) · [D50](decisions.md#d50)
+
+## 141 · Check a gap between populated drawing columns
+
+Risk. Scanning to the last occupied header would skip an earlier blank.
+
+Observation. The writer fills F3 without changing the entry under G3.
+
+[D22](decisions.md#d22) · [D26](decisions.md#d26) · [D39](decisions.md#d39) · [D40](decisions.md#d40) · [D50](decisions.md#d50)
