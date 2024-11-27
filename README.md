@@ -8,3 +8,4 @@ This stage contains the available drawing functions, fictional fixtures and thei
 4. [Operator selection](docs/4-operator-selection.md)
 5. [Page scope](docs/5-page-scope.md)
 6. [Workbook](docs/6-workbook.md)
+7. [Desktop recovery](docs/7-desktop-recovery.md)

@@ -47,6 +47,11 @@ class Examples(unittest.TestCase):
         lines = ["clamp", "clamp", "sleeve"]
         self.assertEqual(cells["E8"] + Counter(lines)["clamp"], 4)
         self.assertNotEqual(cells["E8"] + int("clamp" in lines), 4)
+    def test_manual_prompt_hypothesis(self):
+        values = ["0000-0000000", "0000–0000000", ""]
+        self.assertEqual([bool(re.fullmatch(r"[0-9]{4}-[0-9]{7}", v)) for v in values],
+                         [True, False, False])
+        self.assertEqual(list(map(bool, values)), [True, True, False])
 
 class Guide(unittest.TestCase):
     def test_case_links(self):

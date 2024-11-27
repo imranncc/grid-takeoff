@@ -289,3 +289,10 @@ Source day (discussion, UTC) 2024-10-17 · Analysis written 2026-12-23
 
 A refusal can span multiple lines and pass a length check. Inspect the header after supplying prose in place of a label.
 
+<a id="d41"></a>
+## D41 · Separate first launch from normal startup
+
+Source day (discussion, UTC) 2024-11-27 · Analysis written 2026-12-23
+
+A previously selected workbook can hide a missing packaged resource. Compare an empty working directory with a valid saved selection and a stale pointer.
+
