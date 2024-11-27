@@ -304,3 +304,13 @@ class Workflow(unittest.TestCase):
         saved = t.export(t.extract(self.doc), self.path/"result")
         ws = t.load_workbook(saved).active
         self.assertEqual((ws["B8"].value,ws["E8"].value), ("CLAMP", 2))
+
+    def test_master_copy(self):
+        master = self.path/"master.xlsx"
+        book = t.Workbook()
+        book.active["B9"]="FUSE"
+        book.save(master)
+        before=master.read_bytes()
+        result=t.export([self.item()],self.path/"copy",master)
+        self.assertEqual(t.load_workbook(result).active["E9"].value,1)
+        self.assertEqual(before,master.read_bytes())
