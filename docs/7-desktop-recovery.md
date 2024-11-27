@@ -16,3 +16,11 @@ Risk. A template and the selected output must stay independent.
 Observation. Changing the copy leaves the template value and its file bytes intact.
 
 [D41](decisions.md#d41)
+
+## 159 · Check control flow after canceling new workbook creation
+
+Risk. Calling quit alone does not return from the handler.
+
+Observation. With an empty destination and a missing template the handler reports two errors.
+
+[D41](decisions.md#d41)
