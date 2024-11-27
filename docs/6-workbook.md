@@ -200,3 +200,11 @@ Risk. Formatting can prevent an exact master match.
 Observation. The emphasized unit is rejected while the unwrapped copy is counted.
 
 [D09](decisions.md#d09) · [D13](decisions.md#d13) · [D24](decisions.md#d24) · [D30](decisions.md#d30)
+
+## 148 · Check how a longer master code passes a prefix regex
+
+Risk. The desktop regex is anchored only at the beginning.
+
+Observation. An extended code counts when the exact same full string is in the register.
+
+[D09](decisions.md#d09) · [D23](decisions.md#d23) · [D24](decisions.md#d24)
