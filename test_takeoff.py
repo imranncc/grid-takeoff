@@ -276,3 +276,7 @@ class Workflow(unittest.TestCase):
         self.assertIsNone(ws["E8"].value)
         self.assertEqual(ws["E9"].value, 1)
         self.assertEqual(ws["E297"].value, "**O1**")
+
+    def test_review_duplicates(self):
+        ws = self.saved({})
+        self.assertEqual([ws[f"E{r}"].value for r in range(297,300)],["CLAMP","CLAMP","FUSE"])
