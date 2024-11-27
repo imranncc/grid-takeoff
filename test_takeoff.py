@@ -284,3 +284,7 @@ class Workflow(unittest.TestCase):
     def test_bad_count(self):
         with self.assertRaisesRegex(ValueError, "Invalid count"):
             self.saved({"B8":"CLAMP", "E8":"many"})
+
+    def test_overlapping_master(self):
+        with self.assertRaisesRegex(ValueError, "overlaps"):
+            self.saved({"B297":"CLAMP"})
