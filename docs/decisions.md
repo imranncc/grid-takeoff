@@ -282,3 +282,10 @@ Source day (discussion, UTC) 2024-10-17 · Analysis written 2026-12-23
 
 A visible result can coexist with an unchanged file. Close the writer, reopen the chosen destination and inspect the affected cell before accepting the update.
 
+<a id="d30"></a>
+## D30 · Treat prose as a possible header
+
+Source day (discussion, UTC) 2024-10-17 · Analysis written 2026-12-23
+
+A refusal can span multiple lines and pass a length check. Inspect the header after supplying prose in place of a label.
+
