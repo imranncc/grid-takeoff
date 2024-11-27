@@ -260,3 +260,8 @@ class Workflow(unittest.TestCase):
     def test_leading_zeros(self):
         ws = self.saved({}, [self.item("P0001\nCLAMP")])
         self.assertEqual((ws["E5"].value,ws["E6"].value),("P0001",1))
+
+    def test_header_rejection(self):
+        for text in ["P8", "Here is the answer\nP1\nCLAMP", "P2\nP3\nCLAMP", ""]:
+            with self.assertRaises(ValueError):
+                self.item(text)

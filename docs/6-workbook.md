@@ -176,3 +176,11 @@ Risk. Extracting every digit or converting to an integer loses the original nota
 Observation. The complete header survives while row six contains only the first digit sequence as text.
 
 [D22](decisions.md#d22) · [D26](decisions.md#d26)
+
+## 145 · Inspect slot use after a one-line reply
+
+Risk. A refusal without any items could consume the next valid slot.
+
+Observation. The one-line message raises the error dialog and leaves E free.
+
+[D24](decisions.md#d24) · [D30](decisions.md#d30)
