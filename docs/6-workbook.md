@@ -256,3 +256,11 @@ Risk. A hardcoded offset and a dynamic rule agree on one template length.
 Observation. Removing B296 moves the next rejection up to F296 from E297.
 
 [D26](decisions.md#d26) · [D29](decisions.md#d29)
+
+## 155 · Compare in-memory counts with disk after a failed save
+
+Risk. The handler catches a write exception after changing the workbook.
+
+Observation. The dialog reports failure while E8 is one in memory and empty on disk.
+
+[D28](decisions.md#d28)

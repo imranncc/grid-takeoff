@@ -288,3 +288,9 @@ class Workflow(unittest.TestCase):
     def test_overlapping_master(self):
         with self.assertRaisesRegex(ValueError, "overlaps"):
             self.saved({"B297":"CLAMP"})
+
+    def test_save_exception(self):
+        with patch.object(t.Workbook,"save",side_effect=PermissionError):
+            with self.assertRaises(PermissionError):
+                t.register([self.item()],self.path/"bad.xlsx")
+        self.assertFalse((self.path/"bad.xlsx").exists())
