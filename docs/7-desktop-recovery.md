@@ -32,3 +32,11 @@ Risk. The application stores the previous path outside the sheet.
 Observation. Accepting a valid stored path bypasses file selection entirely.
 
 [D41](decisions.md#d41)
+
+## 161 · Trace recovery from a stale workbook reference
+
+Risk. A saved path can outlive the workbook it refers to.
+
+Observation. Only the existing-file question is asked and the replacement path is written.
+
+[D41](decisions.md#d41)
