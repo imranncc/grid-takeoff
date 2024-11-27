@@ -264,3 +264,11 @@ Risk. The handler catches a write exception after changing the workbook.
 Observation. The dialog reports failure while E8 is one in memory and empty on disk.
 
 [D28](decisions.md#d28)
+
+## 156 · Check a retry after the missing destination is restored
+
+Risk. A failed submission can occupy a column in the still-live workbook.
+
+Observation. Saving again persists the same header twice under E and F.
+
+[D28](decisions.md#d28)
