@@ -48,3 +48,11 @@ Risk. Declining a recent file and choosing a new one require two decisions.
 Observation. The new-file handler runs once and the previous pointer remains until creation succeeds.
 
 [D41](decisions.md#d41)
+
+## 163 · Check cancellation during workbook selection
+
+Risk. A user can close the second dialog without a selection.
+
+Observation. The handler signals an error and quits without writing a recent-file pointer.
+
+[D41](decisions.md#d41)
