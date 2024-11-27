@@ -184,3 +184,11 @@ Risk. A refusal without any items could consume the next valid slot.
 Observation. The one-line message raises the error dialog and leaves E free.
 
 [D24](decisions.md#d24) · [D30](decisions.md#d30)
+
+## 146 · Track an explanatory preface into the header row
+
+Risk. More than one line is enough to pass the initial guard.
+
+Observation. The introduction becomes E5 and the real header falls into E11.
+
+[D09](decisions.md#d09) · [D13](decisions.md#d13) · [D24](decisions.md#d24) · [D30](decisions.md#d30)
