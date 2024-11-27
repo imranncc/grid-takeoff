@@ -8,3 +8,11 @@ Risk. A clean installation may be missing the file used to create a new workbook
 Observation. The missing template raises a dialog, stops the root and creates no file.
 
 [D41](decisions.md#d41)
+
+## 158 · Check that copying a synthetic master leaves it intact
+
+Risk. A template and the selected output must stay independent.
+
+Observation. Changing the copy leaves the template value and its file bytes intact.
+
+[D41](decisions.md#d41)
