@@ -240,3 +240,11 @@ Risk. The old counter aborted on text. A later fallback can silently reset it.
 Observation. A text three becomes four while an invalid count restarts at one.
 
 [D24](decisions.md#d24) · [D27](decisions.md#d27) · [D38](decisions.md#d38)
+
+## 153 · Check actual persistence beyond column Z
+
+Risk. Returning a candidate column alone cannot prove a successful export.
+
+Observation. AA3 and AA8 survive a save after 22 occupied columns.
+
+[D37](decisions.md#d37)
