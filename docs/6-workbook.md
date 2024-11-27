@@ -208,3 +208,11 @@ Risk. The desktop regex is anchored only at the beginning.
 Observation. An extended code counts when the exact same full string is in the register.
 
 [D09](decisions.md#d09) · [D23](decisions.md#d23) · [D24](decisions.md#d24)
+
+## 149 · Compare case-sensitive lookup with outer whitespace trimming
+
+Risk. Trimming an identifier does not normalize its case.
+
+Observation. A spaced uppercase value counts and a lowercase one goes below the master.
+
+[D09](decisions.md#d09) · [D23](decisions.md#d23) · [D24](decisions.md#d24)
