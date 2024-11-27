@@ -226,3 +226,31 @@ def register(items, path, master=None):
         column += 1
     book.save(path)
     book.close()
+import json
+import tempfile
+
+
+def export(items, destination, master=None):
+    destination = Path(destination).absolute()
+    if destination.exists() or destination.is_symlink():
+        raise ValueError("Choose a new output folder")
+    with tempfile.TemporaryDirectory(dir=destination.parent) as work:
+        batch = Path(work) / "result"
+        batch.mkdir()
+        path = batch / "takeoff.xlsx"
+        register(items, path, master)
+        receipts(items, batch)
+        check = load_workbook(path)
+        sheet = check.worksheets[0]
+        saved = Counter((sheet.cell(3, c).value, sheet.cell(5, c).value,
+                         sheet.cell(6, c).value) for c in range(5, sheet.max_column + 1))
+        check.close()
+        if Counter((i.sheet, i.header, i.number) for i in items) - saved:
+            raise ValueError("Saved headers did not match the selections")
+        (batch / "selections.json").write_text(
+            json.dumps([vars(item) for item in items], ensure_ascii=False, indent=2) + "\n",
+            encoding="utf8")
+        if destination.exists():
+            raise ValueError("Destination changed during export")
+        batch.rename(destination)
+    return destination / "takeoff.xlsx"

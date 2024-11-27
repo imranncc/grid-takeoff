@@ -294,3 +294,13 @@ class Workflow(unittest.TestCase):
             with self.assertRaises(PermissionError):
                 t.register([self.item()],self.path/"bad.xlsx")
         self.assertFalse((self.path/"bad.xlsx").exists())
+
+    def test_missing_master(self):
+        with self.assertRaises(FileNotFoundError):
+            t.export([self.item()], self.path/"out", self.path/"missing.xlsx")
+        self.assertFalse((self.path/"out").exists())
+
+    def test_without_template(self):
+        saved = t.export(t.extract(self.doc), self.path/"result")
+        ws = t.load_workbook(saved).active
+        self.assertEqual((ws["B8"].value,ws["E8"].value), ("CLAMP", 2))
