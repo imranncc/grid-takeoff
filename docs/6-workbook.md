@@ -232,3 +232,11 @@ Risk. A blank line can shift every subsequent review entry.
 Observation. The second unknown appears at E13 with an empty E12 between them.
 
 [D24](decisions.md#d24)
+
+## 152 · Compare numeric text with an existing nonnumeric count
+
+Risk. The old counter aborted on text. A later fallback can silently reset it.
+
+Observation. A text three becomes four while an invalid count restarts at one.
+
+[D24](decisions.md#d24) · [D27](decisions.md#d27) · [D38](decisions.md#d38)

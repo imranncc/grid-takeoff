@@ -280,3 +280,7 @@ class Workflow(unittest.TestCase):
     def test_review_duplicates(self):
         ws = self.saved({})
         self.assertEqual([ws[f"E{r}"].value for r in range(297,300)],["CLAMP","CLAMP","FUSE"])
+
+    def test_bad_count(self):
+        with self.assertRaisesRegex(ValueError, "Invalid count"):
+            self.saved({"B8":"CLAMP", "E8":"many"})
