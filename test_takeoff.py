@@ -314,3 +314,7 @@ class Workflow(unittest.TestCase):
         result=t.export([self.item()],self.path/"copy",master)
         self.assertEqual(t.load_workbook(result).active["E9"].value,1)
         self.assertEqual(before,master.read_bytes())
+
+    def test_prevent_overwrite(self):
+        with self.assertRaises(ValueError):
+            t.export([self.item()], self.path)
