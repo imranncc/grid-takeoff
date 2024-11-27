@@ -216,3 +216,11 @@ Risk. Trimming an identifier does not normalize its case.
 Observation. A spaced uppercase value counts and a lowercase one goes below the master.
 
 [D09](decisions.md#d09) · [D23](decisions.md#d23) · [D24](decisions.md#d24)
+
+## 150 · Compare O and zero in a live master lookup
+
+Risk. The same visual ambiguity can map to two different parts.
+
+Observation. Two spellings in B8 and B9 receive independent counts.
+
+[D09](decisions.md#d09) · [D23](decisions.md#d23) · [D24](decisions.md#d24)

@@ -270,3 +270,9 @@ class Workflow(unittest.TestCase):
         ws = self.saved({}, [self.item("P1\n=1+2")])
         self.assertEqual(ws["E297"].data_type, "s")
         self.assertEqual(ws["E297"].value, "=1+2")
+
+    def test_exact_lookup(self):
+        ws = self.saved({"B8":"O1", "B9":"01"}, [self.item("P1\n01\n**O1**")])
+        self.assertIsNone(ws["E8"].value)
+        self.assertEqual(ws["E9"].value, 1)
+        self.assertEqual(ws["E297"].value, "**O1**")
