@@ -192,3 +192,11 @@ Risk. More than one line is enough to pass the initial guard.
 Observation. The introduction becomes E5 and the real header falls into E11.
 
 [D09](decisions.md#d09) · [D13](decisions.md#d13) · [D24](decisions.md#d24) · [D30](decisions.md#d30)
+
+## 147 · Check the effect of Markdown around an otherwise valid unit
+
+Risk. Formatting can prevent an exact master match.
+
+Observation. The emphasized unit is rejected while the unwrapped copy is counted.
+
+[D09](decisions.md#d09) · [D13](decisions.md#d13) · [D24](decisions.md#d24) · [D30](decisions.md#d30)
