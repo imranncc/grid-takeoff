@@ -248,3 +248,11 @@ Risk. Returning a candidate column alone cannot prove a successful export.
 Observation. AA3 and AA8 survive a save after 22 occupied columns.
 
 [D37](decisions.md#d37)
+
+## 154 · Compare row 297 with the end of a shorter register
+
+Risk. A hardcoded offset and a dynamic rule agree on one template length.
+
+Observation. Removing B296 moves the next rejection up to F296 from E297.
+
+[D26](decisions.md#d26) · [D29](decisions.md#d29)
