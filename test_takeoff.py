@@ -265,3 +265,8 @@ class Workflow(unittest.TestCase):
         for text in ["P8", "Here is the answer\nP1\nCLAMP", "P2\nP3\nCLAMP", ""]:
             with self.assertRaises(ValueError):
                 self.item(text)
+
+    def test_formula_text(self):
+        ws = self.saved({}, [self.item("P1\n=1+2")])
+        self.assertEqual(ws["E297"].data_type, "s")
+        self.assertEqual(ws["E297"].value, "=1+2")
