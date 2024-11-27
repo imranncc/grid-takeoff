@@ -40,3 +40,11 @@ Risk. A saved path can outlive the workbook it refers to.
 Observation. Only the existing-file question is asked and the replacement path is written.
 
 [D41](decisions.md#d41)
+
+## 162 · Follow the new-file path after declining a recent workbook
+
+Risk. Declining a recent file and choosing a new one require two decisions.
+
+Observation. The new-file handler runs once and the previous pointer remains until creation succeeds.
+
+[D41](decisions.md#d41)
