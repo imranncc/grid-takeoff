@@ -24,3 +24,11 @@ Risk. Calling quit alone does not return from the handler.
 Observation. With an empty destination and a missing template the handler reports two errors.
 
 [D41](decisions.md#d41)
+
+## 160 · Check startup with a valid saved workbook
+
+Risk. The application stores the previous path outside the sheet.
+
+Observation. Accepting a valid stored path bypasses file selection entirely.
+
+[D41](decisions.md#d41)
