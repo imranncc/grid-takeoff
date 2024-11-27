@@ -224,3 +224,11 @@ Risk. The same visual ambiguity can map to two different parts.
 Observation. Two spellings in B8 and B9 receive independent counts.
 
 [D09](decisions.md#d09) · [D23](decisions.md#d23) · [D24](decisions.md#d24)
+
+## 151 · Trace a blank response line between two unknown parts
+
+Risk. A blank line can shift every subsequent review entry.
+
+Observation. The second unknown appears at E13 with an empty E12 between them.
+
+[D24](decisions.md#d24)
