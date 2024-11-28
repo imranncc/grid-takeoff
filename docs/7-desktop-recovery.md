@@ -64,3 +64,11 @@ Risk. A path may disappear between the picker and load.
 Observation. The file loader raises FileNotFoundError instead of constructing a new register.
 
 [D41](decisions.md#d41)
+
+## 165 · Separate invalid workbook contents from a missing path
+
+Risk. Existence checks alone cannot establish a usable workbook.
+
+Observation. A present but unreadable XLSX raises BadZipFile.
+
+[D41](decisions.md#d41)
