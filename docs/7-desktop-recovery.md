@@ -56,3 +56,11 @@ Risk. A user can close the second dialog without a selection.
 Observation. The handler signals an error and quits without writing a recent-file pointer.
 
 [D41](decisions.md#d41)
+
+## 164 · Check a workbook removed after selection
+
+Risk. A path may disappear between the picker and load.
+
+Observation. The file loader raises FileNotFoundError instead of constructing a new register.
+
+[D41](decisions.md#d41)
