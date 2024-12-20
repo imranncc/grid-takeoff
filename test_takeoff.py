@@ -343,3 +343,10 @@ class Workflow(unittest.TestCase):
         records = t.json.loads((out/"selections.json").read_text())
         self.assertEqual([r["page"] for r in records],[1,1,2,2])
         self.assertEqual(len(list(out.glob("*.txt"))),2)
+
+    def test_recovery(self):
+        with patch.object(t,"receipts",side_effect=OSError):
+            with self.assertRaises(OSError):
+                t.export([self.item()], self.path/"retry")
+        self.assertEqual(list(self.path.iterdir()), [])
+        self.assertTrue(t.export([self.item()], self.path/"retry").exists())

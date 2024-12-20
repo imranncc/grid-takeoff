@@ -144,3 +144,11 @@ Risk. A manual correction can itself violate the fixed pattern.
 Observation. An invalid replacement produces an error and no save.
 
 [D44](decisions.md#d44)
+
+## 175 · Trace manual recovery after a recognition exception
+
+Risk. A failed transcription request should leave a path for manual entry.
+
+Observation. The strict handler catches a simulated exception and accepts a valid replacement.
+
+[D44](decisions.md#d44)
