@@ -136,3 +136,11 @@ Risk. The report of a second popup cannot establish that every successful respon
 Observation. A four-digit prefix, ASCII hyphen and seven digits bypass the manual prompt.
 
 [D44](decisions.md#d44)
+
+## 174 · Check the strict manual submission path
+
+Risk. A manual correction can itself violate the fixed pattern.
+
+Observation. An invalid replacement produces an error and no save.
+
+[D44](decisions.md#d44)
