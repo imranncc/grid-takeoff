@@ -336,3 +336,10 @@ class Workflow(unittest.TestCase):
         ws = t.load_workbook(out/"takeoff.xlsx").active
         self.assertEqual([ws[c].value for c in ("E3","E5","E6","E8","H3","H6","H9")],
                          ["GRID-1","P27",27,2,"GRID-2",38,1])
+
+    def test_cli_manifest(self):
+        out = self.path/"bundle"
+        t.main([str(self.base/"native.pdf"),str(out)])
+        records = t.json.loads((out/"selections.json").read_text())
+        self.assertEqual([r["page"] for r in records],[1,1,2,2])
+        self.assertEqual(len(list(out.glob("*.txt"))),2)

@@ -128,3 +128,11 @@ Risk. An en dash can look like an ordinary hyphen in terminal output.
 Observation. The typographic separator triggers the manual prompt even though all digits are present.
 
 [D44](decisions.md#d44)
+
+## 173 · Distinguish a valid automatic ID from a look-alike
+
+Risk. The report of a second popup cannot establish that every successful response triggered it.
+
+Observation. A four-digit prefix, ASCII hyphen and seven digits bypass the manual prompt.
+
+[D44](decisions.md#d44)
