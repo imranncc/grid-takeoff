@@ -296,3 +296,17 @@ Source day (discussion, UTC) 2024-11-27 · Analysis written 2026-12-23
 
 A previously selected workbook can hide a missing packaged resource. Compare an empty working directory with a valid saved selection and a stale pointer.
 
+<a id="d42"></a>
+## D42 · Keep manual entry reachable
+
+Source day (discussion, UTC) 2024-12-20 · Analysis written 2026-12-23
+
+An unreadable title should leave the drawing available for inspection. Inject a recognition failure and a save failure separately to locate the recovery boundary.
+
+<a id="d45"></a>
+## D45 · Vary the page dimensions
+
+Source day (discussion, UTC) 2024-12-21 · Analysis written 2026-12-23
+
+A fixed title crop can miss a resized drawing. Compare partial overlap and a complete miss, then check whether the previous identifier survives.
+

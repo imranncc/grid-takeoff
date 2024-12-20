@@ -72,3 +72,11 @@ Risk. Existence checks alone cannot establish a usable workbook.
 Observation. A present but unreadable XLSX raises BadZipFile.
 
 [D41](decisions.md#d41)
+
+## 166 · Inspect a title crop outside the page
+
+Risk. An older ID can persist when drawing dimensions change.
+
+Observation. The empty intersection clears the previous ID despite a supplied answer.
+
+[D42](decisions.md#d42) · [D45](decisions.md#d45)

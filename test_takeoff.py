@@ -318,3 +318,8 @@ class Workflow(unittest.TestCase):
     def test_prevent_overwrite(self):
         with self.assertRaises(ValueError):
             t.export([self.item()], self.path)
+
+    def test_manual_cli(self):
+        out = self.path/"manual"
+        t.main([str(self.base/"native.pdf"),str(out),"--box","2=270,300,30,85","--id","2=R1"])
+        self.assertEqual((out/"001-R1.txt").read_text().splitlines(), ["P27","CLAMP","CLAMP","SLEEVE"])
