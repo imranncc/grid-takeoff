@@ -168,3 +168,11 @@ Risk. An unnecessary request could be made after the last free column disappears
 Observation. The handler opens the document but returns before painting or requesting the ID.
 
 [D42](decisions.md#d42)
+
+## 178 · Compare the first repaint with title recognition
+
+Risk. Blocking on recognition before painting can hide the selected drawing.
+
+Observation. The display callback runs before the ID callback.
+
+[D42](decisions.md#d42)
