@@ -176,3 +176,11 @@ Risk. Blocking on recognition before painting can hide the selected drawing.
 Observation. The display callback runs before the ID callback.
 
 [D42](decisions.md#d42)
+
+## 179 · Trace a single manual correction into the later writer
+
+Risk. An unrecognized drawing needs a human decision.
+
+Observation. The handler prompts once and forwards the entered nonempty label without the strict regex.
+
+[D42](decisions.md#d42) · [D45](decisions.md#d45)
