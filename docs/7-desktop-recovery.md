@@ -80,3 +80,11 @@ Risk. An older ID can persist when drawing dimensions change.
 Observation. The empty intersection clears the previous ID despite a supplied answer.
 
 [D42](decisions.md#d42) · [D45](decisions.md#d45)
+
+## 167 · Compare partial and complete title crops
+
+Risk. A fixed rectangle may intersect only a sliver of a valid page.
+
+Observation. The renderer receives bounds capped at width 2100 and height 1550.
+
+[D42](decisions.md#d42) · [D45](decisions.md#d45)
