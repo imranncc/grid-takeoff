@@ -120,3 +120,11 @@ Risk. Excluding letters alone cannot prove an ID contains digits.
 Observation. A pair of dashes is accepted while a whitespace response is rejected.
 
 [D42](decisions.md#d42) · [D45](decisions.md#d45)
+
+## 172 · Compare separators under the fixed drawing format
+
+Risk. An en dash can look like an ordinary hyphen in terminal output.
+
+Observation. The typographic separator triggers the manual prompt even though all digits are present.
+
+[D44](decisions.md#d44)
