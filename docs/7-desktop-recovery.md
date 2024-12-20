@@ -112,3 +112,11 @@ Risk. An identifier can look numeric without using zero.
 Observation. Letter O remains in the result. An alphabetic prefix causes rejection.
 
 [D42](decisions.md#d42) · [D45](decisions.md#d45)
+
+## 171 · Check punctuation-only transcription against the letter rule
+
+Risk. Excluding letters alone cannot prove an ID contains digits.
+
+Observation. A pair of dashes is accepted while a whitespace response is rejected.
+
+[D42](decisions.md#d42) · [D45](decisions.md#d45)
