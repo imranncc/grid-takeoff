@@ -88,3 +88,11 @@ Risk. A fixed rectangle may intersect only a sliver of a valid page.
 Observation. The renderer receives bounds capped at width 2100 and height 1550.
 
 [D42](decisions.md#d42) · [D45](decisions.md#d45)
+
+## 168 · Check for stale identity after a rendering error
+
+Risk. A nonempty clip can still fail during image creation.
+
+Observation. A renderer exception discards the old value and returns no result.
+
+[D42](decisions.md#d42) · [D45](decisions.md#d45)
