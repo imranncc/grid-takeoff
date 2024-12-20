@@ -104,3 +104,11 @@ Risk. There may be no page zero to inspect.
 Observation. The ID is cleared when reading the first page raises an exception.
 
 [D42](decisions.md#d42) · [D45](decisions.md#d45)
+
+## 170 · Check the special treatment of O in drawing identifiers
+
+Risk. An identifier can look numeric without using zero.
+
+Observation. Letter O remains in the result. An alphabetic prefix causes rejection.
+
+[D42](decisions.md#d42) · [D45](decisions.md#d45)

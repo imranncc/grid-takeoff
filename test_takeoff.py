@@ -329,3 +329,10 @@ class Workflow(unittest.TestCase):
             t.options(["1=A1","1=A2"])
         with self.assertRaises(ValueError):
             t.options(["1=1,2,3"],True)
+
+    def test_cli_scan_workbook(self):
+        out = self.path/"scan"
+        t.main([str(self.base/"scan.pdf"),str(out)])
+        ws = t.load_workbook(out/"takeoff.xlsx").active
+        self.assertEqual([ws[c].value for c in ("E3","E5","E6","E8","H3","H6","H9")],
+                         ["GRID-1","P27",27,2,"GRID-2",38,1])
