@@ -160,3 +160,11 @@ Risk. The surviving open handler trusts the upstream result rather than matching
 Observation. The same en-dash ID now reaches the writer without manual entry.
 
 [D44](decisions.md#d44)
+
+## 177 · Check title lookup with a full worksheet
+
+Risk. An unnecessary request could be made after the last free column disappears.
+
+Observation. The handler opens the document but returns before painting or requesting the ID.
+
+[D42](decisions.md#d42)
