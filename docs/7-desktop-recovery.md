@@ -96,3 +96,11 @@ Risk. A nonempty clip can still fail during image creation.
 Observation. A renderer exception discards the old value and returns no result.
 
 [D42](decisions.md#d42) · [D45](decisions.md#d45)
+
+## 169 · Locate the empty-document guard
+
+Risk. There may be no page zero to inspect.
+
+Observation. The ID is cleared when reading the first page raises an exception.
+
+[D42](decisions.md#d42) · [D45](decisions.md#d45)

@@ -323,3 +323,9 @@ class Workflow(unittest.TestCase):
         out = self.path/"manual"
         t.main([str(self.base/"native.pdf"),str(out),"--box","2=270,300,30,85","--id","2=R1"])
         self.assertEqual((out/"001-R1.txt").read_text().splitlines(), ["P27","CLAMP","CLAMP","SLEEVE"])
+
+    def test_cli_options(self):
+        with self.assertRaises(ValueError):
+            t.options(["1=A1","1=A2"])
+        with self.assertRaises(ValueError):
+            t.options(["1=1,2,3"],True)
