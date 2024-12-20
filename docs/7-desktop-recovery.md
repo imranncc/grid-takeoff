@@ -152,3 +152,11 @@ Risk. A failed transcription request should leave a path for manual entry.
 Observation. The strict handler catches a simulated exception and accepts a valid replacement.
 
 [D44](decisions.md#d44)
+
+## 176 · Compare the return-first handler with the strict drawing rule
+
+Risk. The surviving open handler trusts the upstream result rather than matching the pattern again.
+
+Observation. The same en-dash ID now reaches the writer without manual entry.
+
+[D44](decisions.md#d44)
