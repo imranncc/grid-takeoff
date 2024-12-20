@@ -254,3 +254,46 @@ def export(items, destination, master=None):
             raise ValueError("Destination changed during export")
         batch.rename(destination)
     return destination / "takeoff.xlsx"
+import argparse
+
+
+def options(values, boxes=False):
+    output = {}
+    for value in values:
+        page, arg = value.split("=", 1)
+        number = int(page)
+        if boxes:
+            coords = list(map(float, arg.split(",")))
+            if len(coords) != 4:
+                raise ValueError("Provide four point coordinates")
+            output.setdefault(number, []).append(coords)
+        else:
+            if number in output or not arg:
+                raise ValueError("Specify each drawing ID once")
+            output[number] = arg
+    return output
+
+
+def main(argv=None):
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("pdf", type=Path)
+    parser.add_argument("output", type=Path)
+    parser.add_argument("--master", type=Path)
+    parser.add_argument("--mode", choices=["auto", "native", "ocr"], default="auto")
+    parser.add_argument("--box", action="append", default=[], metavar="PAGE=X,Y,X,Y")
+    parser.add_argument("--id", action="append", default=[], metavar="PAGE=NAME")
+    # browser options
+    args = parser.parse_args(argv)
+    try:
+        with pdf.open(args.pdf) as doc:
+            if not doc.is_pdf or doc.needs_pass or not len(doc):
+                raise ValueError("Choose a readable, unlocked PDF")
+            # browser entry
+            items = extract(doc, args.mode, options(args.id), options(args.box, True))
+            print(export(items, args.output, args.master))
+    except Exception as exc:
+        parser.exit(1, f"Takeoff stopped. {exc}\n")
+
+
+if __name__ == "__main__":
+    main()

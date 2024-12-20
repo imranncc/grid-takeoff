@@ -9,3 +9,7 @@ This stage contains the available drawing functions, fictional fixtures and thei
 5. [Page scope](docs/5-page-scope.md)
 6. [Workbook](docs/6-workbook.md)
 7. [Desktop recovery](docs/7-desktop-recovery.md)
+
+## Command line
+
+Run `python demo.py samples` then `python takeoff.py samples/native.pdf native-result`. Open native-result/takeoff.xlsx and check E8 for two clamps. Use `--help` for manual regions, drawing corrections and workbook options.
