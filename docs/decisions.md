@@ -310,3 +310,10 @@ Source day (discussion, UTC) 2024-12-21 · Analysis written 2026-12-23
 
 A fixed title crop can miss a resized drawing. Compare partial overlap and a complete miss, then check whether the previous identifier survives.
 
+<a id="d44"></a>
+## D44 · Compare separators before prompting
+
+Source day (discussion, UTC) 2024-12-21 · Analysis written 2026-12-23
+
+A visible identifier was followed by a manual prompt. Swap a hyphen for a dash in fictional input to test one plausible explanation. The reported cause remains unresolved.
+
