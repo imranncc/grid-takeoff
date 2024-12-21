@@ -224,3 +224,11 @@ Risk. Closing the window does not run either button callback in this simulation.
 Observation. When the wait returns directly the old ID remains visible to the caller.
 
 [D43](decisions.md#d43)
+
+## 185 · Check navigation intent while waiting for manual entry
+
+Risk. Waiting for the window and grabbing input are different behaviors.
+
+Observation. The later handler waits but never acquires a modal grab.
+
+[D43](decisions.md#d43)
