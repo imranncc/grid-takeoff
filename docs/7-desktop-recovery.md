@@ -232,3 +232,11 @@ Risk. Waiting for the window and grabbing input are different behaviors.
 Observation. The later handler waits but never acquires a modal grab.
 
 [D43](decisions.md#d43)
+
+## 186 · Compare the earlier modal grab with the later popup
+
+Risk. A modal grab can block the navigation needed to read the title block.
+
+Observation. The earlier callback requests a grab before waiting and returns no ID on dismissal.
+
+[D43](decisions.md#d43)
