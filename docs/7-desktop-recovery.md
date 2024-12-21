@@ -192,3 +192,11 @@ Risk. Discarding the document would lose the operator’s review position.
 Observation. Cancel shows an error, performs no save and retains the open PDF.
 
 [D42](decisions.md#d42) · [D45](decisions.md#d45)
+
+## 181 · Compare the extraction notification with a failed DWG save
+
+Risk. A success dialog can follow a caught workbook error.
+
+Observation. The real drawing writer reports its failed save while the caller still announces extraction.
+
+[D42](decisions.md#d42)
