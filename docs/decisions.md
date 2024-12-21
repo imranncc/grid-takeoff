@@ -317,3 +317,10 @@ Source day (discussion, UTC) 2024-12-21 · Analysis written 2026-12-23
 
 A visible identifier was followed by a manual prompt. Swap a hyphen for a dash in fictional input to test one plausible explanation. The reported cause remains unresolved.
 
+<a id="d43"></a>
+## D43 · Check navigation during recovery
+
+Source day (discussion, UTC) 2024-12-20 · Analysis written 2026-12-23
+
+A blocking dialog simplifies control flow but can prevent inspection of the drawing. Check pan, zoom and dismissal while entry is pending on a real display.
+

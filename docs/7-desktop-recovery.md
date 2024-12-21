@@ -200,3 +200,11 @@ Risk. A success dialog can follow a caught workbook error.
 Observation. The real drawing writer reports its failed save while the caller still announces extraction.
 
 [D42](decisions.md#d42)
+
+## 182 · Check whitespace handling in manual entry
+
+Risk. An untrimmed drawing label can fail a later comparison.
+
+Observation. The submit callback trims the entry and destroys the temporary window.
+
+[D43](decisions.md#d43)
