@@ -350,3 +350,8 @@ class Workflow(unittest.TestCase):
                 t.export([self.item()], self.path/"retry")
         self.assertEqual(list(self.path.iterdir()), [])
         self.assertTrue(t.export([self.item()], self.path/"retry").exists())
+
+    def test_no_export_when_id_unresolved(self):
+        with patch.object(t,"identify",return_value=""):
+            with self.assertRaisesRegex(ValueError,"needs"):
+                t.extract(self.doc)

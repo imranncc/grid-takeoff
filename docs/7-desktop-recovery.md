@@ -184,3 +184,11 @@ Risk. An unrecognized drawing needs a human decision.
 Observation. The handler prompts once and forwards the entered nonempty label without the strict regex.
 
 [D42](decisions.md#d42) · [D45](decisions.md#d45)
+
+## 180 · Inspect document state after canceling manual entry
+
+Risk. Discarding the document would lose the operator’s review position.
+
+Observation. Cancel shows an error, performs no save and retains the open PDF.
+
+[D42](decisions.md#d42) · [D45](decisions.md#d45)
