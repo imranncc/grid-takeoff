@@ -208,3 +208,11 @@ Risk. An untrimmed drawing label can fail a later comparison.
 Observation. The submit callback trims the entry and destroys the temporary window.
 
 [D43](decisions.md#d43)
+
+## 183 · Compare the Cancel button with closing the entry window
+
+Risk. The cancel callback explicitly clears the previous ID.
+
+Observation. Clicking Cancel returns None even with a preexisting ID.
+
+[D43](decisions.md#d43)
