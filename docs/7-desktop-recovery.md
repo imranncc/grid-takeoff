@@ -216,3 +216,11 @@ Risk. The cancel callback explicitly clears the previous ID.
 Observation. Clicking Cancel returns None even with a preexisting ID.
 
 [D43](decisions.md#d43)
+
+## 184 · Check stale state after window dismissal without a button
+
+Risk. Closing the window does not run either button callback in this simulation.
+
+Observation. When the wait returns directly the old ID remains visible to the caller.
+
+[D43](decisions.md#d43)
