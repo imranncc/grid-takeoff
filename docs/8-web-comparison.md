@@ -40,3 +40,11 @@ Risk. A master can extend past the rows returned to the viewer.
 Observation. The processor knows B81 while row 81 stays outside the state snapshot.
 
 [D46](decisions.md#d46) · [D50](decisions.md#d50)
+
+## 192 · Check whether an external map edit changes matching
+
+Risk. A caller may retain and modify the returned lookup table.
+
+Observation. Mutating the copy does not redirect a count away from row eight.
+
+[D46](decisions.md#d46)
