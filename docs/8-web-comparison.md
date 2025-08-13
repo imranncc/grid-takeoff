@@ -48,3 +48,11 @@ Risk. A caller may retain and modify the returned lookup table.
 Observation. Mutating the copy does not redirect a count away from row eight.
 
 [D46](decisions.md#d46)
+
+## 193 · Compare a web refresh with an external workbook edit
+
+Risk. The web helper rebuilds from memory while the desktop handler rereads the file.
+
+Observation. A change saved through another workbook never enters the existing web map.
+
+[D31](decisions.md#d31) · [D46](decisions.md#d46)
