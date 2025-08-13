@@ -324,3 +324,10 @@ Source day (discussion, UTC) 2024-12-20 · Analysis written 2026-12-23
 
 A blocking dialog simplifies control flow but can prevent inspection of the drawing. Check pan, zoom and dismissal while entry is pending on a real display.
 
+<a id="d46"></a>
+## D46 · Compare persisted results across interfaces
+
+Source day (discussion, UTC) 2025-08-13 · Analysis written 2026-12-23
+
+A web summary can agree with a desktop count while exported cells differ. Reopen both outputs with a short list and a populated range.
+

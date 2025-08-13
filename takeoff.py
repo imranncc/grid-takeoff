@@ -282,13 +282,17 @@ def main(argv=None):
     parser.add_argument("--mode", choices=["auto", "native", "ocr"], default="auto")
     parser.add_argument("--box", action="append", default=[], metavar="PAGE=X,Y,X,Y")
     parser.add_argument("--id", action="append", default=[], metavar="PAGE=NAME")
-    # browser options
+    parser.add_argument("--review", action="store_true")
     args = parser.parse_args(argv)
     try:
         with pdf.open(args.pdf) as doc:
             if not doc.is_pdf or doc.needs_pass or not len(doc):
                 raise ValueError("Choose a readable, unlocked PDF")
-            # browser entry
+            if args.review:
+                if args.box:
+                    raise ValueError("Use interactive selection or --box separately")
+                import review
+                return review.run(doc, args)
             items = extract(doc, args.mode, options(args.id), options(args.box, True))
             print(export(items, args.output, args.master))
     except Exception as exc:

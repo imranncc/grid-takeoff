@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><title>Grid Takeoff</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:15px system-ui;color:#103934;background:#f1f5f3}
+header,nav,footer{display:flex;align-items:center;gap:10px;padding:12px 18px;background:white}
+header{background:#123e38;color:white}header strong{font-size:21px;letter-spacing:-.6px}
+output{margin-left:auto}main{display:grid;grid-template-columns:minmax(0,1fr) 345px;height:calc(100vh - 120px)}
+aside{background:#fff;padding:16px;overflow:auto}section{padding:18px;overflow:auto}
+button,input,textarea,select{padding:8px;border:1px solid #b5c6c0;border-radius:5px;background:white;color:inherit;font:inherit}
+button{cursor:pointer}button:hover{background:#e0ede6}button.primary{background:#126c59;color:white}
+figure{margin:0;position:relative;width:100%;box-shadow:0 3px 14px #192d2920;touch-action:none;cursor:crosshair}
+img{width:100%;display:block;user-select:none}i{position:absolute;pointer-events:none;border:2px solid #078265;background:#15cd9225}
+input,textarea{width:100%;margin:5px 0}textarea{min-height:100px;font:14px monospace}
+article{border-top:1px solid #dce4df;margin-top:15px;padding-top:10px}
+small{color:#50655e}nav{flex-wrap:wrap}body.busy main,body.busy nav{pointer-events:none;opacity:.72}
+</style>
+<header><strong>Grid Takeoff</strong> / Drawing review <output id="status" role="status">Opening…</output></header>
+<nav><button id="prev">←</button><span id="counter"></span><button id="next">→</button>
+<button id="minus">−</button><button id="fit">Fit</button><button id="plus">+</button>
+<button id="find">Find boxes on page</button><select id="mode" aria-label="Manual crop reading">
+<option value="">Default reading</option><option value="native">PDF text</option><option value="ocr">Local OCR</option>
+<option value="manual">Type manually</option></select></nav>
+<main><section><figure><img alt="Current drawing" draggable="false"><i hidden></i></figure></section>
+<aside><label>Drawing ID for this page<input id="sheet" placeholder="Enter drawing ID"></label>
+<small>Drag around one pole at a time. Correct each reading below. Include the pole heading and one part per line. Only listed boxes will be saved.</small>
+<div id="list"></div><footer><button id="save" class="primary">Export reviewed boxes</button></footer></aside></main>
+<script>
+const $=s=>document.querySelector(s), fig=$('figure'), img=$('img'), mark=$('i'), statusBar=$('output')
+let page=1, info, start, zoom=1, busy=false
+const ids={}, rows=[]
+async function api(op,data={}){
+ const res=await fetch('./',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({op,page,...data})})
+ const value=await res.json()
+ if(!res.ok)throw Error(value.error)
+ return value
+}
+async function task(fn){
+ if(busy)return
+ busy=true;document.body.classList.add('busy');statusBar.textContent='Working…'
+ try{statusBar.textContent=await fn()||'Ready'}
+ catch(e){statusBar.textContent=e.message}
+ finally{busy=false;document.body.classList.remove('busy')}
+}
+function add(text){
+ const row={page,text};rows.push(row)
+ const card=document.createElement('article'), input=document.createElement('textarea'), remove=document.createElement('button')
+ card.append('Page '+page);input.value=text;input.oninput=()=>row.text=input.value
+ input.setAttribute('aria-label','Reading on page '+page)
+ remove.textContent='Remove';remove.onclick=()=>{rows.splice(rows.indexOf(row),1);card.remove()}
+ card.append(input,remove);$('#list').append(card)
+}
+async function load(n){
+ const details=await api('info',{page:n})
+ page=n;info=details;mark.hidden=true;start=null
+ img.src=String(n);$('#counter').textContent=n+' / '+info.count
+ $('#sheet').value=ids[n]||''
+ await img.decode()
+ if(!(n in ids))ids[n]=(await api('identify')).id
+ $('#sheet').value=ids[n]
+ return ids[n]?'Ready':'Enter a drawing ID'
+}
+$('#sheet').oninput=e=>ids[page]=e.target.value
+$('#prev').onclick=()=>task(()=>load(Math.max(1,page-1)))
+$('#next').onclick=()=>task(()=>load(Math.min(info.count,page+1)))
+function scale(n){zoom=Math.min(5,Math.max(.5,n));fig.style.width=zoom*100+'%'}
+$('#plus').onclick=()=>scale(zoom*1.25);$('#minus').onclick=()=>scale(zoom/1.25);$('#fit').onclick=()=>scale(1)
+function point(e){
+ const r=fig.getBoundingClientRect()
+ return [(e.clientX-r.left)/r.width,(e.clientY-r.top)/r.height]
+}
+fig.onpointerdown=e=>{
+ if(busy||!info||!img.naturalWidth)return
+ fig.setPointerCapture(e.pointerId);start=point(e);mark.hidden=true;mark.style.borderColor='#b36900'
+}
+fig.onpointermove=e=>{
+ if(!start)return
+ const [x,y]=point(e),[a,b]=start;mark.hidden=false
+ Object.assign(mark.style,{left:Math.min(a,x)*100+'%',top:Math.min(b,y)*100+'%',width:Math.abs(x-a)*100+'%',height:Math.abs(y-b)*100+'%'})
+}
+fig.onpointercancel=()=>{start=null;mark.hidden=true}
+fig.onpointerup=e=>{
+ if(!start)return
+ fig.onpointermove(e)
+ const [x,y]=point(e),[a,b]=start;start=null
+ if(Math.abs(x-a)*info.width<2||Math.abs(y-b)*info.height<2){mark.hidden=true;return}
+ task(async()=>{
+  const mode=$('#mode').value,box=[a*info.width,b*info.height,x*info.width,y*info.height]
+  const text=mode==='manual'?'':(await api('read',{box,...(mode?{mode}:{})})).text
+  add(text);mark.style.borderColor=text?'#078265':'#bf3d22';return text?'Added for review':'Enter the reading manually'
+ })
+}
+$('#find').onclick=()=>task(async()=>{
+ if(rows.some(r=>r.page===page))throw Error('Remove existing boxes on this page before automatic selection')
+ const found=(await api('find')).rows
+ for(const [,text] of found)add(text)
+ return found.length+' boxes added for review'
+})
+$('#save').onclick=()=>task(async()=>{
+ const result=await api('save',{rows:rows.map(r=>({...r,id:ids[r.page]||''}))})
+ $('#save').disabled=true;return 'Saved '+result.file+' in the chosen output folder'
+})
+task(()=>load(1))
+</script></html>
