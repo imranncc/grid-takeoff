@@ -355,3 +355,14 @@ class Workflow(unittest.TestCase):
         with patch.object(t,"identify",return_value=""):
             with self.assertRaisesRegex(ValueError,"needs"):
                 t.extract(self.doc)
+
+    def review(self, op, **data):
+        import review
+        args = t.argparse.Namespace(mode="native", id=[], output=self.path/"web", master=None)
+        return review.action(self.doc,args,dict(op=op,**data))
+
+    def test_web_persistence(self):
+        rows = [{"id":"A1","page":1,"text":"P17\nCLAMP\nCLAMP"}]
+        self.assertEqual(self.review("save", rows=rows)["file"], "takeoff.xlsx")
+        ws = t.load_workbook(self.path/"web/takeoff.xlsx").active
+        self.assertEqual(ws["E8"].value, 2)

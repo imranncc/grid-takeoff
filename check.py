@@ -52,6 +52,14 @@ class Examples(unittest.TestCase):
         self.assertEqual([bool(re.fullmatch(r"[0-9]{4}-[0-9]{7}", v)) for v in values],
                          [True, False, False])
         self.assertEqual(list(map(bool, values)), [True, True, False])
+    def test_summary_and_persistence(self):
+        import json
+        response = {"summary": {"clamp": 2}, "cells": {}}
+        reopened = json.loads(json.dumps(response))
+        self.assertEqual(reopened["summary"]["clamp"], 2)
+        self.assertNotIn("E8", reopened["cells"])
+        response["cells"]["E8"] = 2
+        self.assertEqual(json.loads(json.dumps(response))["cells"]["E8"], 2)
 
 class Guide(unittest.TestCase):
     def test_case_links(self):
