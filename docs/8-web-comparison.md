@@ -16,3 +16,11 @@ Risk. Only one serialization method might lose the header.
 Observation. Both paths omit E5 when the worksheet range ends at B9.
 
 [D46](decisions.md#d46) · [D50](decisions.md#d50)
+
+## 189 · Check a template that already contains the target cells
+
+Risk. A large used range alone cannot describe the cell types present.
+
+Observation. Existing typed placeholders at E5 and E8 retain the updated values after export.
+
+[D46](decisions.md#d46) · [D50](decisions.md#d50)
