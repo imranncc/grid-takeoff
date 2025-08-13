@@ -366,3 +366,6 @@ class Workflow(unittest.TestCase):
         self.assertEqual(self.review("save", rows=rows)["file"], "takeoff.xlsx")
         ws = t.load_workbook(self.path/"web/takeoff.xlsx").active
         self.assertEqual(ws["E8"].value, 2)
+
+    def test_browser_metadata(self):
+        self.assertEqual(self.review("info",page=1), dict(count=2,width=600,height=400))

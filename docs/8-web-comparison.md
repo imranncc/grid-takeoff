@@ -32,3 +32,11 @@ Risk. The state reader starts scanning occupied cells at column A.
 Observation. F8 is present in memory but missing from the preview when A8 is empty.
 
 [D46](decisions.md#d46) · [D50](decisions.md#d50)
+
+## 191 · Locate the preview cutoff on a long master
+
+Risk. A master can extend past the rows returned to the viewer.
+
+Observation. The processor knows B81 while row 81 stays outside the state snapshot.
+
+[D46](decisions.md#d46) · [D50](decisions.md#d50)
