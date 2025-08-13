@@ -24,3 +24,11 @@ Risk. A large used range alone cannot describe the cell types present.
 Observation. Existing typed placeholders at E5 and E8 retain the updated values after export.
 
 [D46](decisions.md#d46) · [D50](decisions.md#d50)
+
+## 190 · Compare counted data with the live preview on sparse rows
+
+Risk. The state reader starts scanning occupied cells at column A.
+
+Observation. F8 is present in memory but missing from the preview when A8 is empty.
+
+[D46](decisions.md#d46) · [D50](decisions.md#d50)
