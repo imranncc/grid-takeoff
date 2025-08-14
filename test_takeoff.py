@@ -393,3 +393,32 @@ class Workflow(unittest.TestCase):
         with self.assertRaises(ValueError):
             self.review("save",rows=[dict(page=1,id="A1",text="Cannot read")])
         self.assertFalse((self.path/"web").exists())
+
+    def test_loopback(self):
+        import review
+        from http.client import HTTPConnection
+        args = t.argparse.Namespace(mode="native", id=[], output=self.path/"http", master=None)
+        server, url = review.server(self.doc,args)
+        server.timeout = 3
+        self.addCleanup(server.server_close)
+        origin, key, _ = url.rsplit("/",2)
+
+        def call(method, tail="", payload=None, source=origin):
+            client = HTTPConnection(*server.server_address,timeout=5)
+            client.request(method, "/"+key+"/"+tail, t.json.dumps(payload) if payload else None,
+                           {"Origin":source,"Content-Type":"application/json"})
+            server.handle_request()
+            answer = client.getresponse()
+            body = answer.read()
+            client.close()
+            return answer.status,body
+
+        self.assertIn(b"Grid Takeoff", call("GET")[1])
+        self.assertTrue(call("GET","1")[1].startswith(b"\x89PNG"))
+        self.assertEqual(call("POST",source="null")[0],403)
+        status, data = call("POST",payload=dict(op="find",page=1))
+        self.assertEqual(status,200)
+        rows = [dict(page=1,id="A1",text=text) for box,text in t.json.loads(data)["rows"]]
+        self.assertEqual(call("POST",payload=dict(op="save",rows=rows))[0],200)
+        self.assertEqual(t.load_workbook(self.path/"http/takeoff.xlsx").active["F6"].value,38)
+
