@@ -248,3 +248,11 @@ Risk. Continuing after a valid match would issue unnecessary requests.
 Observation. One successful attempt returns the base strategy with a single crop.
 
 [D47](decisions.md#d47)
+
+## 218 · Follow failed base detection into the expanded rectangle
+
+Risk. A larger crop must retain the identifying corner.
+
+Observation. The first expansion starts at x 55 and the second is never requested.
+
+[D47](decisions.md#d47)
