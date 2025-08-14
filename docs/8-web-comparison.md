@@ -112,3 +112,11 @@ Risk. An empty A3 makes the last-used calculation restart before column C.
 Observation. The next DWG replaces the previous value at C3 even after two writes.
 
 [D46](decisions.md#d46)
+
+## 201 · Compare numeric zero with the desktop free-slot rule
+
+Risk. A falsy header may be treated as unused even though it contains a value.
+
+Observation. The web finder reuses E5 when it contains zero.
+
+[D46](decisions.md#d46)
