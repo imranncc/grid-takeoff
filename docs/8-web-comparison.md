@@ -192,3 +192,11 @@ Risk. The canvas handler subtracts panning offsets without applying an explicit 
 Observation. The capture uses the translated origin and retains the selected width and height.
 
 [D48](decisions.md#d48)
+
+## 211 · Compare the server success envelope with the viewer reader
+
+Risk. The route returns ok and a processed summary. The viewer checks success and expects text.
+
+Observation. The server-shaped response never enters the display branch. Replacing only the flag still leaves text missing.
+
+[D49](decisions.md#d49)
