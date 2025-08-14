@@ -264,3 +264,11 @@ Risk. A width or height percentage applied to the wrong axis changes which conte
 Observation. After two expansions the last crop spans the right quarter and bottom half.
 
 [D47](decisions.md#d47)
+
+## 220 · Check the end of an unsuccessful title search
+
+Risk. A missed identifier should not inherit a previous confidence score.
+
+Observation. All four attempts finish with null on the supplied configuration.
+
+[D47](decisions.md#d47)
