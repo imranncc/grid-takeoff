@@ -56,3 +56,11 @@ Risk. The web helper rebuilds from memory while the desktop handler rereads the 
 Observation. A change saved through another workbook never enters the existing web map.
 
 [D31](decisions.md#d31) · [D46](decisions.md#d46)
+
+## 194 · Compare padded master IDs with trimmed response text
+
+Risk. The web index keeps whitespace even when the incoming lines are trimmed.
+
+Observation. A padded master key rejects an otherwise identical line.
+
+[D46](decisions.md#d46)
