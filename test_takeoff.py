@@ -369,3 +369,8 @@ class Workflow(unittest.TestCase):
 
     def test_browser_metadata(self):
         self.assertEqual(self.review("info",page=1), dict(count=2,width=600,height=400))
+
+    def test_web_formula(self):
+        self.review("save",rows=[dict(page=1,id="A1",text="P4\n=1+2")])
+        ws=t.load_workbook(self.path/"web/takeoff.xlsx").active
+        self.assertEqual(ws["B8"].data_type,"s")
