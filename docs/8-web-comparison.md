@@ -216,3 +216,11 @@ Risk. Clamping each coordinate alone can still leave an inverted rectangle.
 Observation. The supplied off-page fixture yields a left edge beyond its right edge.
 
 [D47](decisions.md#d47)
+
+## 214 · Compare DWG candidates by nearby hints and format
+
+Risk. A neighboring drawing label can resolve two otherwise identical scores.
+
+Observation. A nearby DWG hint adds two points and repeated regex hits collapse into one entry.
+
+[D47](decisions.md#d47)
