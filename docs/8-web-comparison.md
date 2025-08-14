@@ -224,3 +224,11 @@ Risk. A neighboring drawing label can resolve two otherwise identical scores.
 Observation. A nearby DWG hint adds two points and repeated regex hits collapse into one entry.
 
 [D47](decisions.md#d47)
+
+## 215 · Locate the hint used for a repeated title candidate
+
+Risk. Using the first string position for every match hides a later occurrence beside a label.
+
+Observation. The repeated candidate keeps the unhinted score even beside its second occurrence.
+
+[D47](decisions.md#d47)
