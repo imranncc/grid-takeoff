@@ -184,3 +184,11 @@ Risk. Dragging to the upper left can invert a crop.
 Observation. The browser returns a positive rectangle with its origin at the lower coordinate pair.
 
 [D48](decisions.md#d48)
+
+## 210 · Trace source pixels through the browser crop operation
+
+Risk. The canvas handler subtracts panning offsets without applying an explicit scale conversion.
+
+Observation. The capture uses the translated origin and retains the selected width and height.
+
+[D48](decisions.md#d48)
