@@ -208,3 +208,11 @@ Risk. Expanding around the center would change the corner anchor.
 Observation. A doubled crop keeps the bottom right fixed and clamps its upper left at zero.
 
 [D47](decisions.md#d47)
+
+## 213 · Check expansion beyond the page dimensions
+
+Risk. Clamping each coordinate alone can still leave an inverted rectangle.
+
+Observation. The supplied off-page fixture yields a left edge beyond its right edge.
+
+[D47](decisions.md#d47)
