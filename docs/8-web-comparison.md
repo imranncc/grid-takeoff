@@ -136,3 +136,11 @@ Risk. The route extracts a project parameter after validating a separate body fi
 Observation. A valid route parameter alone cannot satisfy the body validator.
 
 [D47](decisions.md#d47) · [D49](decisions.md#d49)
+
+## 204 · Distinguish drawing-ID input from selection input
+
+Risk. Two handlers expect different image field names.
+
+Observation. A DWG request with the ordinary image field fails. The drawing-specific field passes.
+
+[D47](decisions.md#d47)
