@@ -96,3 +96,11 @@ Risk. A malformed first submission should not shift the next batch.
 Observation. Both a missing second line and an empty header throw before E5 is occupied.
 
 [D46](decisions.md#d46)
+
+## 199 · Check a nonnumeric count on the web
+
+Risk. A text placeholder can turn arithmetic into an invalid number.
+
+Observation. The summary contains NaN and JSON serialization turns it into null.
+
+[D46](decisions.md#d46)
