@@ -72,3 +72,11 @@ Risk. The end anchor excludes codes accepted by the desktop variant.
 Observation. An exact master entry with three trailing letters still goes to rejections.
 
 [D23](decisions.md#d23) · [D46](decisions.md#d46)
+
+## 196 · Compare the letter O and a trailing zero on the web
+
+Risk. Similar-looking codes diverge before master lookup.
+
+Observation. O matches the suffix rule and the fourth digit fails it.
+
+[D23](decisions.md#d23) · [D46](decisions.md#d46)
