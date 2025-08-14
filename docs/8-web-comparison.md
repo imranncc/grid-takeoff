@@ -120,3 +120,11 @@ Risk. A falsy header may be treated as unused even though it contains a value.
 Observation. The web finder reuses E5 when it contains zero.
 
 [D46](decisions.md#d46)
+
+## 202 · Map the viewer fields to the route contract
+
+Risk. The viewer sends image and prompt while the route validator expects imageBase64 and projectId.
+
+Observation. A synthetic viewer request fails at the first field check before any provider call.
+
+[D47](decisions.md#d47) · [D49](decisions.md#d49)

@@ -374,3 +374,9 @@ class Workflow(unittest.TestCase):
         self.review("save",rows=[dict(page=1,id="A1",text="P4\n=1+2")])
         ws=t.load_workbook(self.path/"web/takeoff.xlsx").active
         self.assertEqual(ws["B8"].data_type,"s")
+
+    def test_review_shape(self):
+        self.assertEqual(self.review("identify",page=2), {"id":"GRID-2"})
+        self.assertEqual(len(self.review("find",page=1)["rows"]),2)
+        with self.assertRaises(ValueError):
+            self.review("save", rows=[dict(id="A1",page=0,text="P2\nCLAMP")])

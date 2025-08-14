@@ -331,3 +331,17 @@ Source day (discussion, UTC) 2025-08-13 · Analysis written 2026-12-23
 
 A web summary can agree with a desktop count while exported cells differ. Reopen both outputs with a short list and a populated range.
 
+<a id="d47"></a>
+## D47 · Locate responsibility for drawing identity
+
+Source day (discussion, UTC) 2025-08-13 · Analysis written 2026-12-23
+
+The viewer and service can make different assumptions about who requests a label. Trace the submitted field and selected crop before comparing candidate rankings.
+
+<a id="d49"></a>
+## D49 · Keep clipping and parsing separate
+
+Source day (discussion, UTC) 2025-08-13 · Analysis written 2026-12-23
+
+An inaccessible result could be outside the viewport or absent from the view model. Supply a known response and inspect the parsed value before testing scroll.
+
