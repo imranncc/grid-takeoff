@@ -80,3 +80,11 @@ Risk. Similar-looking codes diverge before master lookup.
 Observation. O matches the suffix rule and the fourth digit fails it.
 
 [D23](decisions.md#d23) · [D46](decisions.md#d46)
+
+## 197 · Trace empty lines through the web processor
+
+Risk. Blank lines can shift desktop rejections while a web summary still includes them in its input length.
+
+Observation. The blank line counts toward length but consumes no rejection cell.
+
+[D46](decisions.md#d46)
