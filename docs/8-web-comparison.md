@@ -128,3 +128,11 @@ Risk. The viewer sends image and prompt while the route validator expects imageB
 Observation. A synthetic viewer request fails at the first field check before any provider call.
 
 [D47](decisions.md#d47) · [D49](decisions.md#d49)
+
+## 203 · Compare project identifiers in the route and body
+
+Risk. The route extracts a project parameter after validating a separate body field.
+
+Observation. A valid route parameter alone cannot satisfy the body validator.
+
+[D47](decisions.md#d47) · [D49](decisions.md#d49)
