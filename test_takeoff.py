@@ -380,3 +380,8 @@ class Workflow(unittest.TestCase):
         self.assertEqual(len(self.review("find",page=1)["rows"]),2)
         with self.assertRaises(ValueError):
             self.review("save", rows=[dict(id="A1",page=0,text="P2\nCLAMP")])
+
+    def test_web_empty_submission(self):
+        with self.assertRaises(ValueError):
+            self.review("save",rows=[])
+        self.assertFalse((self.path/"web").exists())

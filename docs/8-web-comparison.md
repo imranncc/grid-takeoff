@@ -144,3 +144,11 @@ Risk. Two handlers expect different image field names.
 Observation. A DWG request with the ordinary image field fails. The drawing-specific field passes.
 
 [D47](decisions.md#d47)
+
+## 205 · Compare the image validator with the viewer data URI split
+
+Risk. One helper expects an image prefix while the viewer removes it.
+
+Observation. The original synthetic data URI passes the helper and the viewer payload fails it.
+
+[D47](decisions.md#d47)
