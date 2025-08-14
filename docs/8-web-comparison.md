@@ -240,3 +240,11 @@ Risk. A numeric string can satisfy the matcher without a label or separator.
 Observation. A bare six-digit candidate scores one and falls below the acceptance threshold.
 
 [D47](decisions.md#d47)
+
+## 217 · Check termination on a first-region hit
+
+Risk. Continuing after a valid match would issue unnecessary requests.
+
+Observation. One successful attempt returns the base strategy with a single crop.
+
+[D47](decisions.md#d47)
