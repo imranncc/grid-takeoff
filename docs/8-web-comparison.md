@@ -176,3 +176,11 @@ Risk. The browser uses a clamp after multiplication.
 Observation. The two extremes stop at 0.1 and 5 including repeated wheel motion.
 
 [D48](decisions.md#d48)
+
+## 209 · Compare web selection coordinates before and after ordering
+
+Risk. Dragging to the upper left can invert a crop.
+
+Observation. The browser returns a positive rectangle with its origin at the lower coordinate pair.
+
+[D48](decisions.md#d48)
