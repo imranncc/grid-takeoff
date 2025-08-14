@@ -64,3 +64,11 @@ Risk. The web index keeps whitespace even when the incoming lines are trimmed.
 Observation. A padded master key rejects an otherwise identical line.
 
 [D46](decisions.md#d46)
+
+## 195 · Compare the web unit pattern with desktop prefix matching
+
+Risk. The end anchor excludes codes accepted by the desktop variant.
+
+Observation. An exact master entry with three trailing letters still goes to rejections.
+
+[D23](decisions.md#d23) · [D46](decisions.md#d46)
