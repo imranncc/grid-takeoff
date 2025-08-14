@@ -232,3 +232,11 @@ Risk. Using the first string position for every match hides a later occurrence b
 Observation. The repeated candidate keeps the unhinted score even beside its second occurrence.
 
 [D47](decisions.md#d47)
+
+## 216 · Check rejection of a weak title candidate
+
+Risk. A numeric string can satisfy the matcher without a label or separator.
+
+Observation. A bare six-digit candidate scores one and falls below the acceptance threshold.
+
+[D47](decisions.md#d47)
