@@ -388,3 +388,8 @@ class Workflow(unittest.TestCase):
 
     def test_review_reverse(self):
         self.assertEqual(self.review("read", page=1, box=[270,300,30,85])["text"].splitlines()[0],"P27")
+
+    def test_web_bad_reading(self):
+        with self.assertRaises(ValueError):
+            self.review("save",rows=[dict(page=1,id="A1",text="Cannot read")])
+        self.assertFalse((self.path/"web").exists())
