@@ -104,3 +104,11 @@ Risk. A text placeholder can turn arithmetic into an invalid number.
 Observation. The summary contains NaN and JSON serialization turns it into null.
 
 [D46](decisions.md#d46)
+
+## 200 · Trace the first drawing ID on a sparse third row
+
+Risk. An empty A3 makes the last-used calculation restart before column C.
+
+Observation. The next DWG replaces the previous value at C3 even after two writes.
+
+[D46](decisions.md#d46)
