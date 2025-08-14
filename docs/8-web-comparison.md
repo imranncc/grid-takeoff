@@ -152,3 +152,11 @@ Risk. One helper expects an image prefix while the viewer removes it.
 Observation. The original synthetic data URI passes the helper and the viewer payload fails it.
 
 [D47](decisions.md#d47)
+
+## 206 · Trace blank lines through the route before the writer
+
+Risk. Direct processor input and routed input have different line counts.
+
+Observation. An interior blank disappears but the retained lines keep their spaces and carriage returns.
+
+[D47](decisions.md#d47)
