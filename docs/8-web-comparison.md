@@ -88,3 +88,11 @@ Risk. Blank lines can shift desktop rejections while a web summary still include
 Observation. The blank line counts toward length but consumes no rejection cell.
 
 [D46](decisions.md#d46)
+
+## 198 · Check invalid responses before reserving a header column
+
+Risk. A malformed first submission should not shift the next batch.
+
+Observation. Both a missing second line and an empty header throw before E5 is occupied.
+
+[D46](decisions.md#d46)
