@@ -345,3 +345,10 @@ Source day (discussion, UTC) 2025-08-13 · Analysis written 2026-12-23
 
 An inaccessible result could be outside the viewport or absent from the view model. Supply a known response and inspect the parsed value before testing scroll.
 
+<a id="d48"></a>
+## D48 · Separate loading from navigation
+
+Source day (discussion, UTC) 2025-08-13 · Analysis written 2026-12-23
+
+Seeing a page establishes that it loaded. Check whether zoom preserves the point under the pointer, then verify event delivery separately in a browser.
+

@@ -160,3 +160,11 @@ Risk. Direct processor input and routed input have different line counts.
 Observation. An interior blank disappears but the retained lines keep their spaces and carriage returns.
 
 [D47](decisions.md#d47)
+
+## 207 · Check pointer stability across web scale changes
+
+Risk. A scale change without a matching offset moves the point under the cursor.
+
+Observation. The same document coordinate maps back to the cursor after one wheel event.
+
+[D48](decisions.md#d48)
