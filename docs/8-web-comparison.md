@@ -200,3 +200,11 @@ Risk. The route returns ok and a processed summary. The viewer checks success an
 Observation. The server-shaped response never enters the display branch. Replacing only the flag still leaves text missing.
 
 [D49](decisions.md#d49)
+
+## 212 · Trace title search growth from the lower right
+
+Risk. Expanding around the center would change the corner anchor.
+
+Observation. A doubled crop keeps the bottom right fixed and clamps its upper left at zero.
+
+[D47](decisions.md#d47)
