@@ -256,3 +256,11 @@ Risk. A larger crop must retain the identifying corner.
 Observation. The first expansion starts at x 55 and the second is never requested.
 
 [D47](decisions.md#d47)
+
+## 219 · Inspect the last-resort title quadrant
+
+Risk. A width or height percentage applied to the wrong axis changes which context is read.
+
+Observation. After two expansions the last crop spans the right quarter and bottom half.
+
+[D47](decisions.md#d47)
