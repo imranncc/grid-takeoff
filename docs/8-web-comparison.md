@@ -168,3 +168,11 @@ Risk. A scale change without a matching offset moves the point under the cursor.
 Observation. The same document coordinate maps back to the cursor after one wheel event.
 
 [D48](decisions.md#d48)
+
+## 208 · Measure the web wheel limits against desktop overshoot
+
+Risk. The browser uses a clamp after multiplication.
+
+Observation. The two extremes stop at 0.1 and 5 including repeated wheel motion.
+
+[D48](decisions.md#d48)
