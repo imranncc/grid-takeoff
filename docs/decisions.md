@@ -352,3 +352,13 @@ Source day (discussion, UTC) 2025-08-13 · Analysis written 2026-12-23
 
 Seeing a page establishes that it loaded. Check whether zoom preserves the point under the pointer, then verify event delivery separately in a browser.
 
+
+## Decision details and verification
+
+| Question | Decision | Recorded check |
+| --- | --- | --- |
+| Which column can accept a pole? | [Worksheet layout](decisions/worksheet-layout.md) | [Occupied master](evidence/master-workbook.md) |
+| Which drawing owns a quantity? | [Drawing identity](decisions/drawing-identity.md) | [Native text and scan](evidence/native-vs-scan.md) |
+| Did the manual edit reach disk? | [Manual entry](#d42) | [Browser review](evidence/browser-review.md) |
+
+[Reproduce all three checks with synthetic drawings](verification/reproduce.md)
